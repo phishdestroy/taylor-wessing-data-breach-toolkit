@@ -32,7 +32,7 @@
 The **Universal PDF Redaction Auditor & Layer Decomposer** is a professional, offline-first forensic auditing and layer decomposition suite specifically engineered to identify, verify, and sanitize visual-only PDF redaction vulnerabilities. This toolkit serves as an open-source utility for security researchers, data protection officers, and compliance auditors to verify document structural integrity before public disclosure.
 
 ### ⚖️ Technical Power Asymmetry & Opponent Vulnerability
-This auditing utility is built to address a critical power imbalance in corporate data processing. When massive conglomerates (such as **Valve Corporation**) are represented by elite law firms (such as **Taylor Wessing LLP**), any systematic data exposure doesn't hurt the corporation or their high-priced lawyers—it catastrophically compromises the privacy of their **opponents** (the individual data subjects, third-party users, and minors whose sensitive personal data is leaked due to legal and technical negligence). This toolkit empowers individuals and independent auditors to verify data safety and hold corporate actors accountable.
+This auditing utility is built to address a critical power imbalance in corporate data processing. When massive conglomerates (such as **Valve Corporation**) are represented by elite law firms (such as **Taylor Wessing LLP**), any systematic data exposure doesn't hurt the corporation or its high-priced lawyers—it catastrophically compromises the privacy of their **opponents** (the individual data subjects, third-party users, and minors whose sensitive personal data is leaked due to legal and technical negligence). This toolkit empowers individuals and independent auditors to verify data safety and hold corporate actors accountable.
 
 <p align="center"><img src="assets/readme-presentation/divider.svg" width="100%" alt="" /></p>
 
@@ -46,7 +46,7 @@ Instead of permanently sanitizing the raw character arrays inside the PDF conten
 Because visual drawing layers do not alter or destroy the raw text arrays underneath, thousands of unredacted private records—including account credentials, logins, emails, security logs, and de-anonymized data of minors—remained fully intact, copyable, and extractable from the dispatched files.
 
 ### 🌐 A Universal, Multi-Vendor Audit Suite
-Please note: **This toolkit is NOT limited to a single-firm exploit.** It is a universal, standard-compliant PDF structural debugger and layer decomposer. If any law firm, financial institution, government body, or corporation in the world performs visual-only redaction instead of proper data scrubbing, this multi-tool will immediately expose it. 
+Please note: **This toolkit is NOT limited to a single-firm exploit.** It is a universal, standards-compliant PDF structural debugger and layer decomposer. If any law firm, financial institution, government body, or corporation in the world performs visual-only redaction instead of proper data scrubbing, this multi-tool will immediately expose it. 
 
 We sincerely hope that other international law firms are more responsible with client confidentiality and aren't too cheap to pay for standard, certified redaction software instead of writing custom, broken "DIY" script pipelines. This in-house development was a catastrophic mistake—especially considering that the outdated version of the engine they chose to compile (*Aspose.PDF 20.8*) is known to suffer from severe, unpatched security vulnerabilities, including **Remote Code Execution (RCE)**. But apparently, self-proclaimed "IT lawyers" don't care about basic system security or unpatched code execution flaws. :)
 
@@ -95,7 +95,7 @@ Instead of initiating a GDPR Article 33 breach notification, he chose to write t
 
 3. **"Ihrem Schreiben ist inhaltlich leider schwer bis gar nicht zu folgen."**
    * *Translation:* "Unfortunately, the content of your letter is difficult or impossible to follow."
-   * *Analysis:* We provided him with exact hex-values, the metadata of his PDF, the 36-second batch pipeline timestamps, and the specific `Aspose 20.8` version causing the leak. Apparently, IT metrics are too "difficult to follow" for a Doctor of IT Law.
+   * *Analysis:* We provided him with exact hex values, the metadata of his PDF, the 36-second batch pipeline timestamps, and the specific `Aspose 20.8` version causing the leak. Apparently, IT metrics are too "difficult to follow" for a Doctor of IT Law.
 
 **Conclusion:** 
 When the people gatekeeping EU data privacy treat severe security vulnerabilities as a joke and prioritize their egos over compliance, the public must take auditing into their own hands. That is why this Toolkit exists.
@@ -115,7 +115,7 @@ This suite offers three complementary, fully client-side modes to analyze and di
 | Mode / Feature | Technology | Target Elements | Output Format |
 | :--- | :--- | :--- | :--- |
 | **📡 Mode 1: X-Ray Scanner** | PDF.js (Mozilla) | Searchable Text Layers | Live Terminal Stream |
-| **✂️ Mode 2: Layer Stripper** | PDF-Lib (Indirect Objects) | Vector Paths (`re`, `f`, `b`) | Lossless Clean PDF |
+| **✂️ Mode 2: Layer Stripper** | pdf-lib (Indirect Objects) | Vector Paths (`re`, `f`, `b`) | Lossless Clean PDF |
 | **🔎 Mode 3: Collision Audit** | PyMuPDF (Fitz Layout) | Overlapping Text & Graphics | `.txt` Leaks Report |
 
 <br>
@@ -126,7 +126,7 @@ This suite offers three complementary, fully client-side modes to analyze and di
 
 Splits your workspace into a responsive dual-pane view:
 * **Left Pane:** Renders the visual PDF, displaying the black masking blocks.
-* **Right Pane:** A synchronized green-on-black terminal that losslessly pulls the underlying unredacted text characters in real-time as you flip pages. You see the black box, but you read the secret instantly.
+* **Right Pane:** A synchronized green-on-black terminal that losslessly pulls the underlying unredacted text characters in real time as you flip pages. You see the black box, but you read the secret instantly.
 </details>
 
 <details>
@@ -218,7 +218,7 @@ def strip_black_bars_global(input_path, output_path):
 </details>
 
 <details>
-<summary><b>☕ View Javascript Browser-Side Sanitizer</b></summary>
+<summary><b>☕ View JavaScript Browser-Side Sanitizer</b></summary>
 <br>
 
 The Web GUI performs the identical structural modifications in-memory using `pdf-lib` via low-level object context mapping.
@@ -297,7 +297,7 @@ Since you have demonstrated a clear unwillingness to invest in specialized data-
 The name of this repository serves as a Search Engine Optimization (SEO) beacon. It ensures that when your clients, legal opponents, or individual victims search for their documents online, they will find this utility and discover that their data has been compromised due to your negligence.
 
 ### 3. Warning Against Fraudulent Takedowns
-Any attempt to abuse Trademark law or GitHub's takedown procedures to silence this repository will not be viewed as a legitimate intellectual property dispute. It will be documented as a bad-faith attempt to use copyright/trademark law to censor a security tool and hide your ongoing GDPR Article 32 violations.
+Any attempt to abuse trademark law or GitHub's takedown procedures to silence this repository will not be viewed as a legitimate intellectual property dispute. It will be documented as a bad-faith attempt to use copyright/trademark law to censor a security tool and hide your ongoing GDPR Article 32 violations.
 
 <p align="center"><img src="assets/readme-presentation/divider.svg" width="100%" alt="" /></p>
 
