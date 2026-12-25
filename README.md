@@ -1,309 +1,145 @@
-# 📡 THE TAYLOR WESSING DATA BREACH TOOLKIT
-### 🛡️ Universal Forensic Audit & Layer Decomposition Suite for Insecure PDF Redactions
+# PDFWitness v2.0 — Universal Offline PDF Forensics, PKCS#7/eIDAS Signature Verifier, CVE Scanner & Redaction Auditor
 
 <p align="center">
   <img src="https://img.shields.io/badge/License-MIT-red.svg?style=for-the-badge" alt="License: MIT">
-  <img src="https://img.shields.io/badge/Security-100%25_Offline_Local-green.svg?style=for-the-badge" alt="Security: 100% Offline">
-  <img src="https://img.shields.io/badge/Status-Active_OSINT_Forensics-orange.svg?style=for-the-badge" alt="Status: Active OSINT">
+  <img src="https://img.shields.io/badge/Security-100%25_Offline_CSP_Zero_Network-10b981.svg?style=for-the-badge" alt="Security: 100% Offline CSP">
+  <img src="https://img.shields.io/badge/Locales-15_Languages_100%25_Parity-3b82f6.svg?style=for-the-badge" alt="Locales: 15 Languages">
+  <img src="https://img.shields.io/badge/Forensics-PKCS%237_eIDAS_%C2%B7_29%2B_CVEs_%C2%B7_X--Ray-f59e0b.svg?style=for-the-badge" alt="Forensics: PKCS#7 eIDAS, 29+ CVEs, X-Ray">
 </p>
 
-<p align="center"><picture><source media="(max-width:600px) and (prefers-reduced-motion:reduce)" srcset="assets/readme-presentation/hero-mobile-poster.webp" /><source media="(prefers-reduced-motion:reduce)" srcset="assets/readme-presentation/hero-poster.webp" /><source media="(max-width:600px)" srcset="assets/readme-presentation/hero-mobile.webp" /><img src="assets/readme-presentation/hero.webp" width="100%" alt="Investigation overview" /></picture></p>
+<p align="center"><picture><source media="(max-width:600px) and (prefers-reduced-motion:reduce)" srcset="assets/readme-presentation/hero-mobile-poster.webp" /><source media="(prefers-reduced-motion:reduce)" srcset="assets/readme-presentation/hero-poster.webp" /><source media="(max-width:600px)" srcset="assets/readme-presentation/hero-mobile.webp" /><img src="assets/readme-presentation/hero.webp" width="100%" alt="PDFWitness v2.0 — Universal Offline PDF Forensics & Taylor Wessing / Valve GDPR Art. 15 Benchmark" /></picture></p>
 
 <p align="center">
-<a href="https://phishdestroy.github.io/taylor-wessing-data-breach-toolkit/"><img src="assets/readme-presentation/auditor.svg" width="238" height="56" alt="OPEN AUDITOR: Launch the browser tool" /></a>
-<a href="https://raw.githubusercontent.com/phishdestroy/taylor-wessing-data-breach-toolkit/main/pdf-redaction-auditor.zip"><img src="assets/readme-presentation/download.svg" width="238" height="56" alt="DOWNLOAD: Get the offline ZIP package" /></a>
-<a href="https://phishdestroy.io/valve-profits-from-stolen-accounts"><img src="assets/readme-presentation/case.svg" width="238" height="56" alt="INVESTIGATION: Read the full case study" /></a>
+<a href="https://phishdestroy.github.io/taylor-wessing-data-breach-toolkit/"><img src="assets/readme-presentation/auditor.svg" width="238" height="56" alt="OPEN AUDITOR: Launch the offline browser workbench" /></a>
+<a href="https://raw.githubusercontent.com/phishdestroy/taylor-wessing-data-breach-toolkit/main/pdf-redaction-auditor.zip"><img src="assets/readme-presentation/download.svg" width="238" height="56" alt="DOWNLOAD: Get the full offline ZIP suite" /></a>
+<a href="https://phishdestroy.io/valve-profits-from-stolen-accounts"><img src="assets/readme-presentation/case.svg" width="238" height="56" alt="INVESTIGATION: Read the full PhishDestroy case study" /></a>
 </p>
 
+**100% offline, zero-network PDF DFIR workbench (`index.html`, strict `CSP connect-src 'none'`) and synchronized Python CLI (`pdfwitness.py` / `decensor.py`) built for investigative newsrooms, European Data Protection Authorities (DPAs), security researchers, and legal teams.**
+
+Drop **any PDF** — signed eIDAS/PKCS#7 legal filings, multi-XMP corporate disclosures, 830+ page court annexes, server-rendered invoices, or suspicious attachments — and PDFWitness extracts every structural artifact, verifies cryptographic `/ByteRange` digests offline, audits **29+ PDF engine & structural CVEs** (with automatic elapsed SDK-age & unpatched-days calculations), reconstructs an **interactive SVG Artifact & Provenance Lifecycle Graph**, and exposes broken vector redactions live via 60fps Spacebar X-Ray Peel.
+
+<p align="center"><img src="assets/readme-presentation/divider.svg" width="100%" alt="" /></p>
+
+## Core v2.0 Capabilities
+
+| Forensic Capability | Offline Browser Studio (`index.html`) | Python CLI (`pdfwitness.py` / `decensor.py`) |
+| :--- | :---: | :---: |
+| **100% Offline Air-Gapped Execution (`0` Network Requests)** | Yes (`CSP connect-src 'none'`, PWA-ready) | Yes |
+| **ASN.1 DER/BER PKCS#7, CMS, X.509v3, eIDAS QES/QSCD, ISIS-MTT & RFC 3161 TSA Parser** | Yes (`js/pdfwitness-crypto-asn1.js`) | Yes (`pdfwitness_crypto.py`) |
+| **Offline Cryptographic `/ByteRange` SHA-256/384/512 & Shadow Attack (`CVE-2021-44707`) Check** | Yes | Yes |
+| **Visual Signatory / Stripped-Signature Footprint Detection (when PKCS#7 is absent)** | Yes | Yes |
+| **Interactive SVG Artifact & Provenance Lifecycle Graph (clickable DAG + `.svg` export)** | Yes | Yes (`provenance_graph` JSON + CLI) |
+| **Authoritative `/Root /Metadata` Multi-XMP Separation (`Document Root` vs `Revisions` vs `Embedded Assets`)** | Yes | Yes |
+| **Unified Software Toolchain Inventory (`/Info` + XMP + `stEvt` + `/Prop_Build` + Binary Headers)** | Yes | Yes |
+| **29+ PDF Engine CVEs + Structural Threats + Dynamic SDK-Age & Unpatched-Days Calculator** | Yes (`js/pdfwitness-rules.js`) | Yes |
+| **All 7 Fake-Redaction & Hidden-Text Modes (830+ pages, Two-Hand, Box-over-Box, `<1 pt` Cursor Slips)** | Yes (15-page chunked async) | Yes (PyMuPDF engine) |
+| **Dual Separated PDF Outputs: Forensic Unmask vs. Self-Verified 200-DPI / PyMuPDF Destructive Scrub** | Yes (`js/pdfwitness-remediate.js`) | Yes (`--unmask` / `--true-redact`) |
+| **Search & AI / GEO Discovery (`JSON-LD @graph`, 15-Locale `hreflang`, `llms.txt`, `llms-full.txt`, `sitemap.xml`)** | Yes | Yes |
+| **15 Built-In UI Languages (`EN, RU, DE, UK, FR, ES, PL, IT, NL, PT, CS, SV, TR, ZH, JA`) at 100% Key Parity** | Yes (`419/419` keys = `6,285` strings) | — |
+
+<p align="center"><img src="assets/readme-presentation/divider.svg" width="100%" alt="" /></p>
+
+## Quickstart
+
+### 1. Offline Browser Forensic Studio
+
+Launch [https://phishdestroy.github.io/taylor-wessing-data-breach-toolkit/](https://phishdestroy.github.io/taylor-wessing-data-breach-toolkit/) or open `index.html` locally in Chrome, Edge, Brave, Firefox, or Safari (works over `file://` or a local static server):
+
+```bash
+python -m http.server 8766 --bind 127.0.0.1
+```
+
+Drop 1 to 20 local PDFs onto the dropzone (or click **Load 2-PDF Calibration Bundle** to test a live eIDAS QES-signed `DocsCorp PDF` + `Adobe XMP 5.6-c015` cover filing paired with a mixed-redaction `Aspose.PDF 20.8` exhibit):
+- Inspect the **Interactive SVG Artifact & Provenance Lifecycle Graph** (`AUTHORING → PDF_ENGINE → ASSETS/HISTORY → ACTIVE_THREATS → DESTRUCTIVE/FAKE PASS → %%EOF → DIGITAL_SIGNATURE`) and export it as `.svg`.
+- Review **Tab 2: Signatures, Software & CVE** (auto-opens on non-redacted filings) for X.509 signer identity, eIDAS QES/QSCD status, German ISIS-MTT `Rechtsanwalt` attributes, `/Prop_Build` signing software, `/ByteRange` SHA-256 verification, full Software Toolchain Inventory, and 29+ engine & structural CVEs with exact unpatched day counts.
+- Review **Tab 1: Redaction & Layer Audit** + hold **`Space`** on the canvas for instant 60fps **True Stream X-Ray Peel**.
+- Export deterministic `.json`, plain `.txt`, printable HTML/PDF Evidentiary Dossiers, or run **Action B** (200-DPI destructive burn + automatic post-build 0-leak self-verification).
+
+### 2. Python Forensic CLI & CI Policy Gate
+
+Requires Python 3.9+ and `PyMuPDF` (`pip install pymupdf`):
+
+```bash
+# Audit a single PDF or cross-correlate an entire multi-PDF bundle
+python pdfwitness.py ./case_bundle/ --json audit_report.json --extract-txt findings.txt
+
+# Action A (Forensic Inspection Only): strip fake vector & /FRM* masks + uncrop CropBox
+python pdfwitness.py exhibit.pdf --unmask exhibit.FORENSIC_INSPECTION_ONLY.pdf
+
+# Action B (Safe Distribution Copy): destructively burn masks, scrub /Info + XMP + %%EOF & self-verify 0 leaks
+python pdfwitness.py exhibit.pdf --true-redact exhibit.REDACTED_CLEAN.pdf
+
+# Carve historical %%EOF byte slices for time-travel comparison
+python pdfwitness.py exhibit.pdf --carve-revisions ./carved_revisions/
+
+# Run automated 12-test self-verification suite (zero warnings)
+python -W error test_pdfwitness.py
+```
+
+Exit codes for automated publishing / CI gates (`--fail-on {leaks,cve,opsec,any,none}`): `0` (clean), `2` (policy failure), `1` (runtime/IO error).
+
+<p align="center"><img src="assets/readme-presentation/divider.svg" width="100%" alt="" /></p>
+
+## Verified 29+ Engine, Structural & Cryptographic Threat Matrix
+
+PDFWitness strictly separates **Direct Native CVEs**, **Structural PDF Threats**, **Cryptographic Signature Risks**, and **EOL / Transitive SCA Risks**, computing automatic elapsed SDK age and unpatched exposure days relative to each document's compile timestamp:
+
+- **Metadata & Desktop PDF SDKs**: `Adobe XMP Toolkit <= 2020.1` ([**APSB21-65**](https://helpx.adobe.com/security/products/xmp/apsb21-65.html): [`CVE-2021-36050`](https://nvd.nist.gov/vuln/detail/CVE-2021-36050)..`36055`, `CVE-2021-36045`, CVSS 7.8) and pre-2023 builds (`CVE-2021-40716`, `CVE-2021-42733`), `Adobe Acrobat / Distiller / PDFL` (`APSB23-34` / `APSB24-07`), `DocsCorp PDF / pdfDocs` ([retired March 31, 2021](https://www.litera.com/news-and-insights/press-releases/litera-acquires-docscorp) on Litera acquisition + metadata-sanitization policy audit), `Legacy MS Word 2007–2016`, `LibreOffice < 7.6.5` (`CVE-2024-3044`, `CVE-2023-2255`), `Foxit < 12.1` (`CVE-2023-27363`), `PDF-XChange < 10.1`, `Nitro PDF < 14`, `ExifTool < 12.24` (`CVE-2021-22204`).
+- **Server & Programmatic Generators**: `Aspose.PDF <= 19.2` (Talos RCE `CVE-2019-5042/5066/5067`) vs. `19.3–21.1` (5+ yr EOL / transitive `System.Drawing.Common` `CVE-2021-24112`), `Ghostscript < 10.03.1` (`CVE-2024-29510`, `CVE-2023-36664`), `Chromium Skia/PDF < m117` (`CVE-2023-4863`, `CVE-2023-2136`), `wkhtmltopdf <= 0.12.6` (`CVE-2022-35583`), `ReportLab < 3.6.13` (`CVE-2023-33733`), `Dompdf < 2.0.0` (`CVE-2022-28368`), `iText / iTextSharp` (`CVE-2017-9096`, `CVE-2022-24196/24197`), `Apache PDFBox < 2.0.24` (`CVE-2021-27807`), `Apache FOP < 2.10` (`CVE-2024-28168`), `MuPDF < 1.23`, `TCPDF`, `mPDF`, `WeasyPrint`, `Poppler`.
+- **Structural & Cryptographic PDF Threats**: `/JBIG2Decode` (`CVE-2021-30860` FORCEDENTRY class), `/Launch` (`CVE-2010-1240`), `/JS` + `/OpenAction` / `/AA` auto-executing scripts, `/XFA` XML forms, `/RichMedia` / `/U3D`, SMB UNC `\\server\share` & `/GoToR` Net-NTLMv2 leaks (`CVE-2018-4993`), `/ByteRange` digest tampering & Post-Signature Shadow Attacks ([`CVE-2021-44707`](https://nvd.nist.gov/vuln/detail/CVE-2021-44707)), and weak `SHA-1`/`MD5` signature hashes.
+
+<p align="center"><img src="assets/readme-presentation/divider.svg" width="100%" alt="" /></p>
+
+## Documented Real-World Benchmark (GDPR Art. 15 & Art. 32 · eIDAS Art. 25(2))
+
+See [llms-full.txt](./llms-full.txt), the `#case-study` section of [index.html](./index.html), and PhishDestroy's primary investigation ([Valve Profits from Stolen Accounts](https://phishdestroy.io/valve-profits-from-stolen-accounts)) for the complete reproducible technical benchmark of a 3-file European GDPR Art. 15 disclosure bundle (**Taylor Wessing Hamburg** for **Valve Corporation**, `VAL24.D1000`), including the **Verified Vulnerability-Age vs. Signatory-Career Chronology** measured to the filing evening (`2025-10-01`):
+
+| Verified Artifact / Milestone | Primary-Source Date | Elapsed to `2025-10-01` | Reproducible Forensic Finding |
+| :--- | :---: | :---: | :--- |
+| **`Adobe XMP Core 5.6-c015` binary** | `2016-11-11` | **`3,246 days` (`8.9 yrs`)** | Embedded inside **both** 830-page `Anlage1.pdf` and signed `Letter 2` (`Dok.-Nr. 42603633`). **2+ years older than signatory Dr. Patrick Vincent Zurheide's entire 2019–2025 Taylor Wessing career**, and `11.9×` older than his `273`-day Salary Partnership (`2025-01-01`). |
+| **`Aspose.PDF for .NET 20.8` engine** | `2020-08-12` | **`1,876 days` (`5.1 yrs`)** | Compiled 830 pages in **`36 seconds`** (`19:58:05→19:58:41`, `uuid:b7a76532...`), stamping `959` `/__aspose` Form XObjects and `986` fake overlays over **`1,054,182` live characters (`124,609` words)** alongside 8 `/UID` Two-Hand pages and p. 448 cursor slip `'08-1'` (`0.0003 pt`). |
+| **`DocsCorp PDF` desktop plugin (`<dc:creator>A.Kusch</dc:creator>`)** | `2021-03-31` (Litera EOL) | **`1,645 days` (`4.5 yrs`)** | Retired brand still running on **`A.Kusch`** (**Andrea Kusch**, Partner Assistant in Taylor Wessing Hamburg's *Tech, Data & Law / IT-Recht & Datenschutzrecht* secretariat `-229` — a **shared multi-partner publishing workstation** serving Hamburg IT-law partners years before Dr. Zurheide became Salary Partner), compiling `Letter 2` (`20:08:16→20:08:18`, `2s`, `+577s` after `Anlage1.pdf`, matching 16-bit `uuid:b7a744e7...`, `p = 1/65,536 = 0.0015%`), leaking DMS `(42603633.1)`, `p.zurheode` typo, and `unsere Mandantin`. |
+| **Adobe `APSB21-65` security patch** | `2021-08-17` (`CVE-2021-36050`) | **`1,506 days` (`4.1 yrs`) UNPATCHED** | CVSS 7.8 ACE & OOB Read stayed unpatched across **all 6** of Dr. Zurheide's 2023–2025 IT-law/GDPR publications (`DB 2025, 786` on Art. 15 DSGVO; `MMR 2025, 325`; `DB 2024`; `DB 2024, 3021`; `K&R 2024, 573`; `DSRITB 2023, 599`) despite his Certified Scrum Master & [2019 Scrum PhD](https://d-nb.info/1205328246) credentials. |
+| **Control Baseline: `Letter 1` (Same Office)** | `2025-08-15` (`Dok.-Nr. 42282474`) | **`47 days` earlier** | 15-year Hamburg Partner **Dr. Tobias Schelinski** (Partner since `2010`; HAW Hamburg lecturer since `2010`, Nordakademie since `2017`) exported `Letter 1` in the **exact same Hamburg office** on modern `Microsoft® Word für Microsoft 365` (`Adobe XMP Core 9.1-c001`, 2023). |
+
+Under **[Regulation (EU) No 910/2014 (`eIDAS`) Art. 25(2)](https://eur-lex.europa.eu/eli/reg/2014/910/oj)** and **[GDPR Art. 5(1)(f), 24 & 32](https://eur-lex.europa.eu/eli/reg/2016/679/oj)**, an assistant operates the corporate desktop image provisioned by firm IT (making the unpatched `A.Kusch` Partner Assistant hub proof of a **multi-partner, practice-wide outbound blast radius**), while 100% of legal accountability attaches strictly to Taylor Wessing's IT governance, data controller `Valve Corporation`, and qualified signatories **Dr. Patrick Vincent Zurheide** & **Dr. Tobias Schelinski**.
+
 <details>
-<summary><strong>Original cover artwork · open full-size originals</strong></summary>
+<summary><strong>Original repository cover artwork</strong></summary>
 
 <p align="center"><a href="image.png"><img src="assets/readme-presentation/original-cover-1.webp" width="100%" alt="Original cover artwork" /></a></p>
 
 </details>
 
-> [!IMPORTANT]
-> ### 🛡️ A Tool for Victims of Corporations: High-Priced Lawyers Do Not Equal Competence.
+---
 
-<p align="center"><img src="assets/readme-presentation/divider.svg" width="100%" alt="" /></p>
+## Repository Layout
 
-## 🔍 Executive Summary
-
-The **Universal PDF Redaction Auditor & Layer Decomposer** is a professional, offline-first forensic auditing and layer decomposition suite specifically engineered to identify, verify, and sanitize visual-only PDF redaction vulnerabilities. This toolkit serves as an open-source utility for security researchers, data protection officers, and compliance auditors to verify document structural integrity before public disclosure.
-
-### ⚖️ Technical Power Asymmetry & Opponent Vulnerability
-This auditing utility is built to address a critical power imbalance in corporate data processing. When massive conglomerates (such as **Valve Corporation**) are represented by elite law firms (such as **Taylor Wessing LLP**), any systematic data exposure doesn't hurt the corporation or its high-priced lawyers—it catastrophically compromises the privacy of their **opponents** (the individual data subjects, third-party users, and minors whose sensitive personal data is leaked due to legal and technical negligence). This toolkit empowers individuals and independent auditors to verify data safety and hold corporate actors accountable.
-
-<p align="center"><img src="assets/readme-presentation/divider.svg" width="100%" alt="" /></p>
-
-## 📊 Case Study: The Taylor Wessing / Valve GDPR Leak
-
-During the processing of GDPR Article 15 Subject Access Requests (SARs) regarding Steam user data, a critical security vulnerability was identified in documents processed and dispatched by external counsel **Taylor Wessing LLP** on behalf of **Valve Corporation**.
-
-### Technical Failure Analysis
-Instead of permanently sanitizing the raw character arrays inside the PDF content streams, an automated, custom PDF generation pipeline (utilizing *Aspose.PDF for .NET*) was deployed. This system programmatically queried coordinates of sensitive fields and drew **solid black vector shapes** (using PDF's `re` and `f`/`F`/`b`/`B` operators) on top of the text.
-
-Because visual drawing layers do not alter or destroy the raw text arrays underneath, thousands of unredacted private records—including account credentials, logins, emails, security logs, and de-anonymized data of minors—remained fully intact, copyable, and extractable from the dispatched files.
-
-### 🌐 A Universal, Multi-Vendor Audit Suite
-Please note: **This toolkit is NOT limited to a single-firm exploit.** It is a universal, standards-compliant PDF structural debugger and layer decomposer. If any law firm, financial institution, government body, or corporation in the world performs visual-only redaction instead of proper data scrubbing, this multi-tool will immediately expose it. 
-
-We sincerely hope that other international law firms are more responsible with client confidentiality and aren't too cheap to pay for standard, certified redaction software instead of writing custom, broken "DIY" script pipelines. This in-house development was a catastrophic mistake—especially considering that the outdated version of the engine they chose to compile (*Aspose.PDF 20.8*) is known to suffer from severe, unpatched security vulnerabilities, including **Remote Code Execution (RCE)**. But apparently, self-proclaimed "IT lawyers" don't care about basic system security or unpatched code execution flaws. :)
-
-<p align="center"><img src="assets/readme-presentation/divider.svg" width="100%" alt="" /></p>
-
-> [!CAUTION]
-> ### 🚨 DIALOGUE WITH DR. PATRICK (THE COVER-UP)
-> PhishDestroy formally notified Taylor Wessing LLP's DPO and Salary Partner, **Dr. Patrick Zurheide**, regarding this massive, systematic exposure of Steam users' PII under GDPR Article 32. 
-> 
-> The response received confirmed that the firm is completely inadequate, deeply incompetent, and has **absolutely no intention of notifying affected data subjects, taking accountability, or warning the public**. 
-> 
-> They thought they could silence the community with expensive legal threats, but they forgot one thing: **the truth is written losslessly inside the byte streams.**
-
-<details>
-<summary><b>📂 Click to Reveal Exhibit A: Leaked Correspondence with Dr. Patrick Zurheide</b></summary>
-<br>
-
-### Exhibit A: The "Entertaining" Data Breach
-
-Below is the exact, unedited response received from **Dr. Patrick Zurheide** (Salary Partner at Taylor Wessing LLP) after PhishDestroy formally notified the firm of their catastrophic PDF redaction failure and the subsequent leak of Steam users' data.
-
-Instead of initiating a GDPR Article 33 breach notification, he chose to write this:
-
-> **From:** p.zurheide@taylorwessing.com
-> **Date:** August 19, 2026
-> 
-> "Guten Tag PhishDestroy-Team,
-> 
-> Vielen Dank für Ihre anscheinend übersetzte, aber durchaus unterhaltsame Nachricht. Auf welche Kommunikation „mit strafrechtlicher Verfolgung“ an das PhishDestroy-Team referenzieren Sie denn? Ich bin mir sicher mit PhishDestroy in keiner Form jemals zuvor kommuniziert zu haben. Bitte stellen Sie diese angebliche Kommunikation daher bereit, um zu verstehen, worum es überhaupt geht.
-> 
-> Ihrem Schreiben ist inhaltlich leider schwer bis gar nicht zu folgen. Als Hinweis: Ein Disclaimer, wie unten in Ihrem Schreiben, was vermeintlich nicht gemacht/beabsichtigt wird, ist bedeutungslos, wenn diesem die eigentlichen Handlungen entgegenstehen.
-> 
-> Patrick Zurheide"
-
-<p align="center"><img src="assets/readme-presentation/divider.svg" width="100%" alt="" /></p>
-
-### 🔍 PhishDestroy Translation & Analysis for the Non-German IT Community:
-
-1. **"Vielen Dank für Ihre anscheinend übersetzte, aber durchaus unterhaltsame Nachricht."**
-   * *Translation:* "Thank you for your apparently translated, but quite entertaining message."
-   * *Analysis:* A highly paid "IT Law Expert" just called a forensic notification of a massive GDPR data leak—involving minors' exposed Steam accounts—"entertaining." 
-
-2. **"Ich bin mir sicher mit PhishDestroy in keiner Form jemals zuvor kommuniziert zu haben."**
-   * *Translation:* "I am sure I have never communicated with PhishDestroy in any form before."
-   * *Analysis:* The classic corporate lawyer tactic of playing dumb. He ignores the fact that he sent criminal threats to the very Steam user we are assisting, choosing instead to argue semantics about the "PhishDestroy" brand name rather than fix his leaking servers.
-
-3. **"Ihrem Schreiben ist inhaltlich leider schwer bis gar nicht zu folgen."**
-   * *Translation:* "Unfortunately, the content of your letter is difficult or impossible to follow."
-   * *Analysis:* We provided him with exact hex values, the metadata of his PDF, the 36-second batch pipeline timestamps, and the specific `Aspose 20.8` version causing the leak. Apparently, IT metrics are too "difficult to follow" for a Doctor of IT Law.
-
-**Conclusion:** 
-When the people gatekeeping EU data privacy treat severe security vulnerabilities as a joke and prioritize their egos over compliance, the public must take auditing into their own hands. That is why this Toolkit exists.
-</details>
-
-### 📚 MUST-READ INVESTIGATIVE WRITEUPS:
-* **🔬 Read the Full Case Study:** [Valve's Profits From Stolen Steam Accounts](https://phishdestroy.io/valve-profits-from-stolen-accounts)
-* **📰 Read Part 1 (Medium Writeup):** [Exposing the Valve Data Breach & Corporate GDPR Negligence](https://phishdestroy.medium.com/my-dog-vs-elite-gdpr-lawyers-the-valve-data-breach-nobody-is-talking-about-f6f7683d813d)
-* **📰 Read Part 2 (Medium Writeup):** [Exposing the 5-Year PDF Redaction Vulnerability inside Global Corporations](https://phishdestroy.medium.com/my-dog-vs-elite-lawyers-part-2-the-5-year-pdf-vulnerability-exposing-global-corporations-81cdad269253)
-
-<p align="center"><img src="assets/readme-presentation/divider.svg" width="100%" alt="" /></p>
-
-## 🛠️ MULTI-TOOL CAPABILITIES
-
-This suite offers three complementary, fully client-side modes to analyze and dismantle fake visual redactions from Taylor Wessing or any other incompetent organization:
-
-| Mode / Feature | Technology | Target Elements | Output Format |
-| :--- | :--- | :--- | :--- |
-| **📡 Mode 1: X-Ray Scanner** | PDF.js (Mozilla) | Searchable Text Layers | Live Terminal Stream |
-| **✂️ Mode 2: Layer Stripper** | pdf-lib (Indirect Objects) | Vector Paths (`re`, `f`, `b`) | Lossless Clean PDF |
-| **🔎 Mode 3: Collision Audit** | PyMuPDF (Fitz Layout) | Overlapping Text & Graphics | `.txt` Leaks Report |
-
-<br>
-
-<details>
-<summary><b>🛰️ Expand Mode 1 Details (X-Ray Live Terminal)</b></summary>
-<br>
-
-Splits your workspace into a responsive dual-pane view:
-* **Left Pane:** Renders the visual PDF, displaying the black masking blocks.
-* **Right Pane:** A synchronized green-on-black terminal that losslessly pulls the underlying unredacted text characters in real time as you flip pages. You see the black box, but you read the secret instantly.
-</details>
-
-<details>
-<summary><b>✂️ Expand Mode 2 Details (Surgical Layer Stripper)</b></summary>
-<br>
-
-A surgical, global stream-level sanitization engine:
-* **Deep Stream Swapping:** Scans every single xref indirect object in the PDF—including Page Contents and nested **Form XObjects** (where template drawings are hidden).
-* **Operator Purge:** Replaces rectangular visual paint commands (`re f`, `re F`, `re b`, `re B`, etc.) with the `n` (no-paint) operator. It physically deletes the black bars, dropping Page 1 black drawings to **exactly 0**, leaving a clean, naked document for download.
-</details>
-
-<p align="center"><img src="assets/readme-presentation/divider.svg" width="100%" alt="" /></p>
-
-## 💻 CLI USAGE (`decensor.py`)
-
-<details>
-<summary><b>🔧 Click to Expand CLI Setup & Requirements</b></summary>
-<br>
-
-### Requirements
-- Python 3.x
-- PyMuPDF library
-
-Install the required library on your local system:
-```bash
-pip install pymupdf
+```text
+.
+├── index.html                    # Offline v2.0 Web Workbench + Schema.org @graph + 15-locale hreflang
+├── manifest.webmanifest          # Offline PWA desktop/mobile web app manifest
+├── assets/
+│   ├── og-card.png               # Crisp 1200x630 OpenGraph / Twitter Card forensic preview (102 KB)
+│   ├── favicon.svg               # Vector PDF forensic shield/loupe icon (+ 180/192/512 PNG icons)
+│   └── readme-presentation/      # Responsive WebP hero banner & SVG action buttons
+├── css/pdfwitness.css            # Evidentiary Paper & Night Studio design tokens
+├── js/
+│   ├── pdfwitness-crypto-asn1.js # Pure-JS ASN.1 DER/BER PKCS#7/X.509/eIDAS/TSA + ByteRange SHA verifier
+│   ├── pdfwitness-engine.js      # Universal multi-XMP, /Info, fonts, 7-mode redactions & Provenance DAG
+│   ├── pdfwitness-rules.js       # 29+ PDF engine CVEs, SDK-age calculator, OPSEC & bundle correlation
+│   ├── pdfwitness-remediate.js   # Action A unmask, Action B 200-DPI burn + self-verify & HTML dossier
+│   ├── pdfwitness-ui.js          # Interactive SVG Provenance Graph, Spectrum Ribbon & Spacebar X-Ray
+│   ├── pdfwitness-i18n.js        # EN / RU / DE localization + dynamic SEO canonical/meta sync
+│   ├── pdfwitness-i18n-extra.js  # UK / PL / CS / FR / ES / IT / NL / PT / SV / TR / ZH / JA packs (100% parity)
+│   └── pdfwitness-specimens.js   # Synthetic 2-PDF calibration bundle (live ASN.1 eIDAS QES + mixed redaction)
+├── lib/                          # Vendored offline PDF.js v3.4.120 & pdf-lib v1.17.1
+├── pdfwitness.py                 # Python CLI & library (PyMuPDF)
+├── pdfwitness_crypto.py          # Pure-Python ASN.1 DER/BER PKCS#7/eIDAS + structural threat engine
+├── decensor.py                   # Drop-in compatible CLI wrapper
+├── test_pdfwitness.py            # 12-test automated verification suite (zero warnings)
+├── llms.txt & llms-full.txt      # AI / GEO machine-readable technical & evidentiary reference
+├── robots.txt & sitemap.xml      # Search engine, AI crawler & 15-language xhtml:link sitemap
+└── SECURITY.md / LICENSE         # Responsible disclosure policy & MIT License
 ```
-</details>
-
-<details>
-<summary><b>📡 Click to Expand CLI Command Reference</b></summary>
-<br>
-
-```bash
-# 1. Decompose PDF to raw text layers (Strips all drawings, lines, and masks globally)
-python decensor.py -i compromised.pdf -d -o naked_document.pdf
-
-# 2. Extract and save all text hidden under black visual shapes to a leaks text report
-python decensor.py -i compromised.pdf -e verified_leaks.txt
-
-# 3. List page-by-page structural element counts (drawings, images, text blocks)
-python decensor.py -i compromised.pdf -l
-
-# 4. Standard stream-level sanitization
-python decensor.py -i compromised.pdf -o unmasked.pdf
-```
-</details>
-
-<p align="center"><img src="assets/readme-presentation/divider.svg" width="100%" alt="" /></p>
-
-## 🔍 CODE WALKTHROUGH
-
-<details>
-<summary><b>🐍 View Python Global Stream Sanitizer</b></summary>
-<br>
-
-The core script uses PyMuPDF's low-level stream reading interfaces. It parses the decompressed cross-reference (`xref`) stream of each page and resource, applies a whitespace-preserving regular expression to swap visual fill operators with a non-painting operator, and reconstructs the PDF stream with full garbage collection and stream deflation.
-
-```python
-import re, fitz
-
-def strip_black_bars_global(input_path, output_path):
-    doc = fitz.open(input_path)
-    for xref in range(1, doc.xref_length()):
-        if not doc.is_stream(xref):
-            continue
-        try:
-            # Skip binary streams (Fonts, Images, Halftones)
-            obj_dict = doc.xref_object(xref)
-            if any(m in obj_dict for m in ["/Type /Font", "/Subtype /Image", "/Type /Halftone"]):
-                continue
-                
-            stream_bytes = doc.xref_stream(xref)
-            text = stream_bytes.decode('latin-1')
-            
-            # Swap rectangular painting operators with no-fill 're n', preserving newlines
-            modified_text, count = re.subn(
-                r'\bre\s+([fFbB]\*?)(?=\s|$)',
-                lambda m: f"re{m.group(0)[2:-len(m.group(1))]}n",
-                text
-            )
-            if count > 0:
-                doc.update_stream(xref, modified_text.encode('latin-1'))
-        except Exception:
-            continue
-    doc.save(output_path, garbage=4, deflate=True, clean=True)
-    doc.close()
-```
-</details>
-
-<details>
-<summary><b>☕ View JavaScript Browser-Side Sanitizer</b></summary>
-<br>
-
-The Web GUI performs the identical structural modifications in-memory using `pdf-lib` via low-level object context mapping.
-
-```javascript
-async function sanitizePdfClientSide(rawPdfBytes) {
-    const { PDFDocument, PDFName, decodePDFRawStream } = PDFLib;
-    const pdfDocInstance = await PDFDocument.load(rawPdfBytes);
-    const context = pdfDocInstance.context;
-    const indirectObjects = context.enumerateIndirectObjects();
-    
-    for (let i = 0; i < indirectObjects.length; i++) {
-        const [ref, pdfObject] = indirectObjects[i];
-        
-        if (pdfObject && typeof pdfObject.getContents === 'function' && pdfObject.dict) {
-            const dict = pdfObject.dict;
-            const type = dict.get(PDFName.of('Type'));
-            const subtype = dict.get(PDFName.of('Subtype'));
-            
-            if (type === PDFName.of('Font') || subtype === PDFName.of('Image') || type === PDFName.of('Halftone')) {
-                continue;
-            }
-            
-            try {
-                const rawData = decodePDFRawStream(pdfObject).decode();
-                const text = Array.from(rawData, byte => String.fromCharCode(byte)).join('');
-                const modifiedText = text.replace(/re(\s+)([fFbB]\*?)(?=\s|$)/g, 're$1n');
-                
-                if (text !== modifiedText) {
-                    const modifiedData = new Uint8Array(modifiedText.length);
-                    for (let k = 0; k < modifiedText.length; k++) {
-                        modifiedData[k] = modifiedText.charCodeAt(k) & 0xff;
-                    }
-                    
-                    const newStreamObj = context.flateStream(modifiedData);
-                    const keys = dict.keys();
-                    for (let k = 0; k < keys.length; k++) {
-                        const key = keys[k];
-                        if (key !== PDFName.of('Filter') && key !== PDFName.of('Length')) {
-                            newStreamObj.dict.set(key, dict.get(key));
-                        }
-                    }
-                    context.assign(ref, newStreamObj);
-                }
-            } catch (err) {
-                continue;
-            }
-        }
-    }
-    return await pdfDocInstance.save();
-}
-```
-</details>
-
-<p align="center"><img src="assets/readme-presentation/divider.svg" width="100%" alt="" /></p>
-
-## ⚖️ ANTI-CENSORSHIP GUARANTEE (SECURITY.md)
-
-Any legal warnings, DMCA takedown requests, or hostile actions initiated by Taylor Wessing LLP, Valve Corporation, or their attorneys to censor this repository **will be treated as public, undeniable proof of attempting to hide their own technical and professional incompetence**.
-
-Such actions will trigger immediate, automated mirroring across decentralized filesystems and escalation of complaints directly to the European Data Protection Board (EDPB).
-
-<p align="center"><img src="assets/readme-presentation/divider.svg" width="100%" alt="" /></p>
-
-## ⚖️ Trademark Defense & Nominative Fair Use Clause
-
-To the legal representatives of Taylor Wessing LLP contemplating a Trademark/UDRP or GitHub Terms of Service complaint regarding the use of your firm’s name in this repository title:
-
-### 1. No Trademark Infringement
-We do not use your corporate logo, branding assets, or trade dress. The use of the text string "Taylor Wessing" is strictly limited to Nominative Fair Use. It is used solely to factually identify the specific entity that generated the compromised GDPR documents which this tool was built to audit. There is zero likelihood of confusion—no reasonable person would believe this forensic tool is sponsored, endorsed, or created by a law firm that doesn't even know how to properly sanitize a PDF.
-
-### 2. Public Interest & Compliance Tooling
-We found it highly unpleasant to associate our clean, open-source repository with your brand. However, it was a necessary technical decision.
-Since you have demonstrated a clear unwillingness to invest in specialized data-sanitization software—and an even greater unwillingness to fulfill your GDPR obligations by notifying the victims of your data leaks—we had to build a compliance tool for you and your victims.
-
-The name of this repository serves as a Search Engine Optimization (SEO) beacon. It ensures that when your clients, legal opponents, or individual victims search for their documents online, they will find this utility and discover that their data has been compromised due to your negligence.
-
-### 3. Warning Against Fraudulent Takedowns
-Any attempt to abuse trademark law or GitHub's takedown procedures to silence this repository will not be viewed as a legitimate intellectual property dispute. It will be documented as a bad-faith attempt to use copyright/trademark law to censor a security tool and hide your ongoing GDPR Article 32 violations.
-
-<p align="center"><img src="assets/readme-presentation/divider.svg" width="100%" alt="" /></p>
-
-> [!NOTE]
-> ### 🔒 ZERO-KNOWLEDGE PRIVACY GUARANTEE
-> This tool runs **100% in your local sandbox** (either inside your browser or via local Python execution). 
-> * No telemetry or tracking scripts.
-> * Zero network requests are initiated during PDF parsing or sanitization.
-> * Your sensitive files never leave your computer.

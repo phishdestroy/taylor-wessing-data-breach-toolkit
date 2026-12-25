@@ -1,0 +1,32 @@
+{
+  "name": "PDFWitness v2.0 — Offline PDF Forensics, Signature, CVE & Redaction Suite",
+  "short_name": "PDFWitness",
+  "description": "100% offline zero-network PDF DFIR workbench: PKCS#7/eIDAS signature & ByteRange verifier, interactive SVG provenance graph, 29+ PDF engine & structural CVEs, and Spacebar X-Ray Peel.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b101b",
+  "theme_color": "#0f172a",
+  "categories": ["security", "developer", "utilities", "productivity"],
+  "lang": "en",
+  "icons": [
+    {
+      "src": "./assets/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "./assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

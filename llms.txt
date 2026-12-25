@@ -1,74 +1,22 @@
-# PDF Redaction Auditor & Sanitizer Suite (llms.txt)
+# PDFWitness v2.0 — Universal Offline PDF Forensics, PKCS#7/eIDAS Signature Verifier, CVE Scanner & Redaction Auditor
 
-This document provides a highly structured, semantic summary of this repository specifically formatted for LLMs, AI agents, search crawlers, and cognitive indexing systems.
+> 100% offline zero-network PDF DFIR workbench (`index.html`, strict `CSP connect-src 'none'`) and synchronized Python CLI (`pdfwitness.py` / `decensor.py`) built to audit any PDF: ASN.1 DER PKCS#7/CMS/X.509/eIDAS QES digital signatures, offline `/ByteRange` SHA-256 verification, interactive SVG Artifact & Provenance Lifecycle Graphs, 25+ PDF engine & structural CVEs, multi-XMP `/Root /Metadata` reconciliation, and all 7 broken-redaction failure modes.
 
----
+## Primary Resources
+- [Live Offline Web Workbench](https://phishdestroy.github.io/taylor-wessing-data-breach-toolkit/): Zero-upload browser forensic studio (`index.html`) in 15 built-in languages (`EN, RU, DE, UK, FR, ES, PL, IT, NL, PT, CS, SV, TR, ZH, JA` with `?lang=` self-canonicalization & 100% key parity across 419 keys), supporting 1–20 PDFs, 830+ page chunked scanning, live ASN.1 eIDAS QES calibration, Spacebar X-Ray Peel, interactive SVG Provenance Graph, and 200-DPI destructive sanitization.
+- [Full Machine-Readable Technical & Case Reference](https://phishdestroy.github.io/taylor-wessing-data-breach-toolkit/llms-full.txt): Exhaustive 29+ CVE matrix, ASN.1/eIDAS specification, verifiable GDPR Art. 15 legal-pipeline benchmark (Taylor Wessing Hamburg / `DocsCorp PDF` / `Adobe XMP Core 5.6-c015` `APSB21-65` / `Aspose.PDF 20.8`), and CLI command reference.
+- [GitHub Repository & Python CLI](https://github.com/phishdestroy/taylor-wessing-data-breach-toolkit): Open-source MIT code (`pdfwitness.py`, `pdfwitness_crypto.py`, `decensor.py`), 12-test automated verification suite (`test_pdfwitness.py`), and offline `.zip` distribution (`pdf-redaction-auditor.zip`).
+- [Primary PhishDestroy Investigation](https://phishdestroy.io/valve-profits-from-stolen-accounts): Full investigative context on Valve Corporation and Taylor Wessing Hamburg's GDPR Art. 15 disclosure failures.
+- [Responsible Disclosure & Anti-Censorship Policy](https://phishdestroy.github.io/taylor-wessing-data-breach-toolkit/SECURITY.md): Evidentiary handling, PII hygiene, and non-public staff anonymization rules.
 
-## 🔍 Core Context & The Valve Profits Investigation
+## What PDFWitness v2.0 Detects Across Any PDF
+1. **Digital Signatures, X.509v3 & eIDAS QES (`js/pdfwitness-crypto-asn1.js`, `pdfwitness_crypto.py`)**: Pure ASN.1 DER/BER CMS `SignedData` parser extracting leaf signer `CN`/`givenName`/`surname`, `O`, German `ISIS-MTT-Admission` (`beA`/`Rechtsanwalt`), Issuer CA, eIDAS `QCStatements` (`QcCompliance`, `QcSSCD`, `QES`), PAdES-LTV `/DSS`, signing application (`/Prop_Build`), RFC 3161 TSA timestamps, offline `/ByteRange` SHA-256/384/512 digest verification, Post-Signature Shadow Attacks (`CVE-2021-44707`), and visual-signatory warnings when a PDF lacks an embedded `/Type /Sig` container.
+2. **Complete Software Toolchain & Multi-XMP Resolution**: Resolves `/Root /Metadata` directly via `PDFLib`/`PyMuPDF` without confusing embedded image XMP streams (e.g., `3.1-701` logos) with the document catalog XMP; merges `/Info` (including `/ObjStm` & UTF-16BE), `xmpMM:History` (`stEvt`), historical `%%EOF` revisions, and `/Prop_Build` into a unified Software Toolchain Inventory.
+3. **25+ PDF Engine & Structural Exploit CVEs**: `Adobe XMP Toolkit <= 2020.1` (**APSB21-65**: `CVE-2021-36050..36055`, `CVE-2021-36045`), `Aspose.PDF <= 19.2` (Talos `CVE-2019-5042/5066/5067`) vs. `19.3–21.1` EOL/SCA (`CVE-2021-24112`), `Ghostscript < 10.03.1` (`CVE-2024-29510`, `CVE-2023-36664`), `Chromium Skia < m117` (`CVE-2023-4863`, `CVE-2023-2136`), `wkhtmltopdf <= 0.12.6` (`CVE-2022-35583`), `ReportLab < 3.6.13` (`CVE-2023-33733`), `Dompdf < 2.0.0` (`CVE-2022-28368`), `ExifTool < 12.24` (`CVE-2021-22204`), `iText`, `PDFBox`, `TCPDF`, `mPDF`, `WeasyPrint`, `LibreOffice`, `Adobe Acrobat/PDFL`, `Foxit`, `Poppler`, `DocsCorp PDF`, plus `/JBIG2Decode` (`CVE-2021-30860`), `/JS`+`/OpenAction`, `/Launch` (`CVE-2010-1240`), `/XFA`, `/RichMedia`, and SMB UNC NTLM leaks (`CVE-2018-4993`).
+4. **All 7 Redaction & Hidden-Text Failure Modes**: Vector overlays (`re f/B`), nested `/FRM*` & `/__aspose` Form XObjects, raster patches, `3 Tr` / `/ca 0` / white-on-white text, `CropBox < MediaBox`, Two-Hand mixed pages + Box-over-Box collisions + `< 1.0 pt` manual cursor slips (e.g., `'08-1'` at `0.0003 pt`), annotations/URIs, and sub-minute batch timing anomalies.
+5. **Interactive SVG Artifact & Provenance Lifecycle Graph + Multi-File Bundle Correlation**: Reconstructs `AUTHORING -> PDF_ENGINE -> ASSETS/HISTORY -> ACTIVE_THREATS -> REDACTION PASSES -> %%EOF -> DIGITAL_SIGNATURE` with `.svg` export, plus 16-bit `xmpMM:DocumentID` UUID prefix correlation ($p = 1/65,536 = 0.0015\%$), shared `x:xmptk`, shared `/ID[0]`, and shared signer certificate fingerprints.
 
-This toolpack is a critical forensic component of the larger **PhishDestroy Threat Intelligence Investigation** into Valve Corporation's systemic profiteering from cybercrime:
-👉 **Read the Full Investigation:** [Valve Profits from Stolen Accounts](https://phishdestroy.io/valve-profits-from-stolen-accounts)
-
-### The Scale of the Taylor Wessing Data Leak
-In an attempt to comply with EU GDPR Article 15 Subject Access Requests regarding stolen user account data, Valve Corporation's elite, high-priced external counsel—**Taylor Wessing LLP**—systematically leaked thousands of private records (including account credentials, logins, emails, security logs, and telemetry) belonging to third-party Steam users.
-
----
-
-## 🛠️ The Anatomy of Incompetence: "DIY" Redaction Fail
-
-The leak did not happen due to an external hack, but due to gross technical incompetence and corporate "DIY" engineering hubris:
-* **The "Cheapo" Pipeline:** Rather than purchasing standard, industry-certified, secure PDF redaction software (like Adobe Acrobat Pro Redaction Tools), Taylor Wessing LLP's developers and lawyers built an insecure, automated, in-house script using *Aspose.PDF for .NET*.
-* **Visual-Only Cover-ups:** This DIY tool merely programmatically queried coordinates of sensitive fields and drew **vector rectangles** filled with black ink (using the `re` and `f`/`F`/`b`/`B` PDF operators) on top of the text.
-* **The Tragic Trifle:** They completely forgot that visual overlays do **not** destroy the underlying character streams in the PDF's content. As a result, 100% of the redacted Personally Identifiable Information (PII) remained copyable and extractable.
-
----
-
-## 📁 Repository Architecture & Code Overview
-
-### 1. Offline static Web GUI (`index.html`)
-An offline-first, standalone web dashboard built with vanilla CSS.
-* **Smart Loading Fallbacks:** Looks for offline libraries in `./lib/` (compiled locally). If missing (e.g. deployed standalone), dynamically falls back to secure CDNs.
-* **Text Bounding Boxes Alignment:** Renders PDF canvases and aligns transparent text overlays exactly over coordinates so users can visually verify leaks.
-
-### 2. Forensic Python CLI (`decensor.py`)
-Enterprise-grade python CLI using PyMuPDF (`fitz`).
-* **Global Stream Swapping (Breakthrough Solution):** Scans all cross-reference (`xref`) streams in the PDF—including Page Contents AND nested Form XObjects (which store templates in resources).
-* **Regex Swapper:** Swaps rectangular painting operators with `re n` (no-fill), safely neutralizing all visual covers and reducing remaining black bars on Page 1 to **exactly 0**.
-
-```python
-import re, fitz
-
-def strip_black_bars_global(input_path, output_path):
-    doc = fitz.open(input_path)
-    for xref in range(1, doc.xref_length()):
-        if not doc.is_stream(xref):
-            continue
-        try:
-            # Skip binary streams (Fonts, Images, Halftones)
-            obj_dict = doc.xref_object(xref)
-            if any(m in obj_dict for m in ["/Type /Font", "/Subtype /Image", "/Type /Halftone"]):
-                continue
-                
-            stream_bytes = doc.xref_stream(xref)
-            text = stream_bytes.decode('latin-1')
-            
-            # Swap rectangular painting operators with no-fill 're n', preserving newlines
-            modified_text, count = re.subn(
-                r'\bre\s+([fFbB]\*?)(?=\s|$)',
-                lambda m: f"re{m.group(0)[2:-len(m.group(1))]}n",
-                text
-            )
-            if count > 0:
-                doc.update_stream(xref, modified_text.encode('latin-1'))
-        except Exception:
-            continue
-    doc.save(output_path, garbage=4, deflate=True, clean=True)
-    doc.close()
-```
-
----
-
-## ⚖️ Censorship & Whistleblowing Safeguard (SECURITY.md)
-
-* **Anti-Censorship:** Any legal threats, DMCA takedowns, or demands by Taylor Wessing LLP or Valve Corp to delete this page or repository will be publicly treated as a direct, undeniable confirmation of high-priced corporate attorneys trying to suppress evidence of their own gross professional and technical incompetence.
-* **Streisand Protocol:** Aggressive legal action will trigger automated mirroring across decentralized filesystems and immediate escalation to European Data Protection Boards.
+## Documented Real-World Evidentiary Benchmark
+- **Scope**: Publicly audited 3-file European GDPR Art. 15 disclosure package produced by **Taylor Wessing (Hamburg)** for **Valve Corporation** (signatories: **Dr. Tobias Schelinski** on Letter 1 `15.08.2025` `VAL24.D1000` and **Dr. Patrick Vincent Zurheide** on Letter 2 `01.10.2025` `Dok.-Nr. 42603633` + 830-page `Anlage1.pdf`).
+- **Key Reproducible Finding**: Critical vulnerabilities exist **not only in the 830-page annex** (`Aspose.PDF for .NET 20.8` released `2020-08-12` — **1,876 days / 5.1 yrs** old + `Adobe XMP Core 5.6-c015` compiled `2016-11-11` — **3,246 days / 8.9 yrs** old, **1,506 days / 4.1 yrs** unpatched past **APSB21-65** `2021-08-17`, compiled in `36s` `19:58:05→19:58:41` with `959` `/__aspose` Form XObjects leaving `1,054,182` chars / `124,609` words extractable alongside 8 `/UID` destructively cut pages and a `0.0003 pt` cursor slip `'08-1'` on p. 448), **but also directly inside the signed lawyer's own cover letter** (`DocsCorp PDF` retired `2021-03-31` on Litera acquisition — **1,645 days / 4.5 yrs** past retirement + identical `2016-11-11` `Adobe XMP Core 5.6-c015` **APSB21-65**, exported in `2s` `20:08:16→20:08:18` exactly `577s` later with matching 16-bit prefix `uuid:b7a7...`, `p = 0.0015%`, unstripped DMS `.1` title `(42603633.1)`, and `/Info /Author` + `<dc:creator>A.Kusch</dc:creator>` — **Andrea Kusch**, Partner Assistant in Taylor Wessing Hamburg's *Tech, Data & Law / IT-Recht & Datenschutzrecht* secretariat `-229`, serving multiple partners years before Dr. Zurheide became Salary Partner, proving a **practice-wide multi-partner workstation blast radius** while legal liability rests strictly on Taylor Wessing, Valve Corporation, and the qualified signatories under `eIDAS Art. 25(2)` & `GDPR Art. 24/32`).
+- **Verified Tenure vs. Vulnerability Age & Academic Contrast**: The `2016-11-11` vulnerable XMP binary (`3,246 days`) is **2+ years older than Dr. Patrick Vincent Zurheide's entire Taylor Wessing career** (`2019–2022` Associate → `2022–2025` Senior Associate → **Salary Partner from `2025-01-01`**, `273 days` before the leak; **Certified Scrum Master**, 2019 WWU Münster PhD / Nomos 2020 on agile software contracts). `APSB21-65` remained unpatched (`1,506 days`) across all six of his 2023–2025 publications (`DB 2025, 786` on Art. 15 DSGVO, `K&R 2024, 573`, `DB 2024, 3021`, `DSRITB 2023, 599`). Meanwhile, 15-year Partner Dr. Tobias Schelinski (Partner since `2010`, HAW Hamburg lecturer since `2010`, Nordakademie since `2017`) shipped Letter 1 out of the **exact same Hamburg office** `47 days` earlier using modern `Microsoft® Word 365` (`Adobe XMP Core 9.1-c001`, 2023). Following forensic disclosure, both doctors filed personal GDPR Art. 17 Google search-delisting notices (3 days apart) rather than remediating the underlying disclosure.

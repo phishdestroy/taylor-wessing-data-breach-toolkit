@@ -1,9 +1,61 @@
-# Robots.txt for PDF Redaction Auditor & Sanitizer Suite
-# Optimized for Search Engine Indexing and AI Crawlers (Maximizing SEO exposure for Taylor Wessing Leak)
+# Robots.txt for PDFWitness v2.0 — Universal Offline PDF Forensics, PKCS#7/eIDAS Signature, CVE & Redaction Suite
+# Explicitly permits traditional search crawlers and AI search / citation / grounding agents.
 
 User-agent: *
 Allow: /
-Disallow:
 
-# XML sitemaps or main files
-Sitemap: sitemap.xml
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: DuckDuckBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: Meta-ExternalAgent
+Allow: /
+
+User-agent: DuckAssistBot
+Allow: /
+
+User-agent: Amazonbot
+Allow: /
+
+User-agent: Cohere-ai
+Allow: /
+
+User-agent: YouBot
+Allow: /
+
+Sitemap: https://phishdestroy.github.io/taylor-wessing-data-breach-toolkit/sitemap.xml
+# Machine-readable AI / GEO indexes:
+# https://phishdestroy.github.io/taylor-wessing-data-breach-toolkit/llms.txt
+# https://phishdestroy.github.io/taylor-wessing-data-breach-toolkit/llms-full.txt
