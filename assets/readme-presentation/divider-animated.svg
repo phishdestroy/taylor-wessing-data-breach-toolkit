@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="28" viewBox="0 0 1200 28" role="img" aria-label="Section divider">
+  <title>Section divider</title>
+  <defs>
+    <linearGradient id="divLine" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1200" y2="0">
+      <stop offset="0" stop-color="#79c9df" stop-opacity="0"/>
+      <stop offset="0.32" stop-color="#79c9df" stop-opacity="0.65"/>
+      <stop offset="0.5" stop-color="#dfbd86" stop-opacity="0.95"/>
+      <stop offset="0.68" stop-color="#79c9df" stop-opacity="0.65"/>
+      <stop offset="1" stop-color="#79c9df" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <path d="M0 14H564M636 14H1200" stroke="url(#divLine)" stroke-width="1.4"/>
+  <path d="M579 14L587 6L595 14L587 22Z" fill="none" stroke="#79c9df" stroke-opacity="0.55"/>
+  <path d="M597 14L605 6L613 14L605 22Z" fill="#dfbd86">
+    <animate attributeName="opacity" values="0.35;1;0.35" dur="2.8s" repeatCount="indefinite"/>
+  </path>
+  <path d="M615 14L623 6L631 14L623 22Z" fill="none" stroke="#d4574a" stroke-opacity="0.6"/>
+  <circle cx="120" cy="14" r="2.2" fill="#79c9df">
+    <animate attributeName="cx" values="110;520;110" dur="5.6s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.2;0.95;0.2" dur="5.6s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="1080" cy="14" r="2.2" fill="#d4574a">
+    <animate attributeName="cx" values="1090;680;1090" dur="5.6s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.2;0.95;0.2" dur="5.6s" repeatCount="indefinite"/>
+  </circle>
+</svg>

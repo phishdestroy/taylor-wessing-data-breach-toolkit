@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="132" height="30" viewBox="0 0 132 30" role="img" aria-label="PDFWitness v2.0.0">
+  <title>PDFWitness v2.0.0</title>
+  <rect x="0.5" y="0.5" width="131" height="29" rx="5" fill="#102033" stroke="#35506b" stroke-opacity="0.85"/>
+  <circle cx="14" cy="15" r="3" fill="#dfbd86"><animate attributeName="opacity" values="0.45;1;0.45" dur="2.2s" repeatCount="indefinite"/></circle>
+  <text x="25" y="19" fill="#dce9f5" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="0.2">PDFWitness v2.0.0</text>
+</svg>

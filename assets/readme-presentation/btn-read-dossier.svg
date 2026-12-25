@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="236" height="58" viewBox="0 0 236 58" role="img" aria-label="READ CASE STUDY: Taylor Wessing &amp; Valve leak">
+  <title>READ CASE STUDY - Taylor Wessing &amp; Valve leak</title>
+  <rect x="0.5" y="0.5" width="235" height="57" rx="8" fill="#0f1d2e" stroke="#334e68"/>
+  <path d="M10 1H72" stroke="#d4574a" stroke-width="2">
+    <animate attributeName="opacity" values="0.55;1;0.55" dur="3s" repeatCount="indefinite"/>
+  </path>
+  <g transform="translate(14, 17)">
+    <rect width="24" height="24" rx="5" fill="#d4574a" fill-opacity="0.12" stroke="#d4574a" stroke-width="1.4"/>
+    <path d="M8 7h8M8 12h8M8 17h5" fill="none" stroke="#d4574a" stroke-width="1.6" stroke-linecap="round"/>
+  </g>
+  <text x="48" y="25" fill="#f0f6fc" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="0.3">READ CASE STUDY</text>
+  <text x="48" y="43" fill="#9cb3c9" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11">Taylor Wessing &amp; Valve leak</text>
+  <path d="M217 25l5 4-5 4" fill="none" stroke="#d4574a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

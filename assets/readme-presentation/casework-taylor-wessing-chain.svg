@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-label="Animated forensic timeline of the Taylor Wessing Hamburg and Valve Corporation GDPR Article 15 breach: 2016 Adobe XMP SDK, 2021 APSB21-65 &amp; DocsCorp EOL, August 2025 Dr. Schelinski Letter 1, October 1 2025 Anlage 1 and Dr. Zurheide Letter 2 via shared A.Kusch Partner Assistant workstation hub.">
+  <title>Taylor Wessing (Hamburg) &amp; Valve Corporation - Binary Forensic Chain</title>
+  <defs>
+    <linearGradient id="railGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ef4444"/>
+      <stop offset="38%" stop-color="#f59e0b"/>
+      <stop offset="72%" stop-color="#79c9df"/>
+      <stop offset="100%" stop-color="#ef4444"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="400" rx="14" fill="#08111a"/>
+  <rect x="0.5" y="0.5" width="1199" height="399" rx="14" fill="none" stroke="#2a435c"/>
+
+  <!-- Header Strip -->
+  <text x="34" y="36" fill="#79c9df" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, 'SFMono-Regular', monospace" font-size="11.5" font-weight="700" letter-spacing="0.6">BINARY EVIDENCE CHAIN · VAL24.D1000 (TAYLOR WESSING HAMBURG / VALVE CORPORATION)</text>
+  <text x="1166" y="36" fill="#dfbd86" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, 'SFMono-Regular', monospace" font-size="11.5" font-weight="700" text-anchor="end">CVE OUTLIVES SIGNATORY TENURE BY 11.9x</text>
+  <path d="M34 50H1166" stroke="#1f3448"/>
+
+  <!-- Main Animated Timeline Rail (y=106) -->
+  <path d="M70 106H1130" stroke="#1d3247" stroke-width="4" stroke-linecap="round"/>
+  <path d="M70 106H1130" stroke="url(#railGrad)" stroke-width="2.5" stroke-dasharray="8 5"/>
+  <!-- Travelling evidence packet -->
+  <circle cx="70" cy="106" r="6" fill="#ffffff">
+    <animate attributeName="cx" values="70;1130;70" dur="9s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- 5 Milestone Nodes along y=106 -->
+  <!-- Milestone 1: 2016-2021 Unpatched Stack -->
+  <g transform="translate(34, 72)">
+    <circle cx="96" cy="34" r="9" fill="#1a0d12" stroke="#ef4444" stroke-width="2.5"/>
+    <text x="96" y="14" fill="#ff8a8a" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, 'SFMono-Regular', monospace" font-size="11" font-weight="700" text-anchor="middle">2016 - 2021 · EOL STACK</text>
+    <rect x="0" y="56" width="212" height="176" rx="10" fill="#101d2d" stroke="#522632"/>
+    <text x="14" y="80" fill="#ffffff" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="700">Unpatched Workstation</text>
+    <text x="14" y="102" fill="#ff9494" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, 'SFMono-Regular', monospace" font-size="10.8" font-weight="700">Adobe XMP 5.6 (2016-11)</text>
+    <text x="14" y="119" fill="#b9cce0" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, 'SFMono-Regular', monospace" font-size="10.2">3,246d old at Oct 2025 filing</text>
+    <text x="14" y="142" fill="#dfbd86" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, 'SFMono-Regular', monospace" font-size="10.8" font-weight="700">DocsCorp EOL (2021-03)</text>
+    <text x="14" y="159" fill="#b9cce0" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, 'SFMono-Regular', monospace" font-size="10.2">1,645d past Litera retirement</text>
+    <text x="14" y="182" fill="#ff9494" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, 'SFMono-Regular', monospace" font-size="10.8" font-weight="700">APSB21-65 (2021-08-17)</text>
+    <text x="14" y="199" fill="#b9cce0" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, 'SFMono-Regular', monospace" font-size="10.2">1,506d unpatched · CVSS 7.8</text>
+    <text x="14" y="219" fill="#7f9ab5" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, 'SFMono-Regular', monospace" font-size="9.6">CVE-2021-36050..36055</text>
+  </g>
+
+  <!-- Milestone 2: Aug 15, 2025 Letter 1 -->
+  <g transform="translate(264, 72)">
+    <circle cx="102" cy="34" r="9" fill="#0d211d" stroke="#34d399" stroke-width="2.5"/>
+    <text x="102" y="14" fill="#6ee7b7" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, 'SFMono-Regular', monospace" font-size="11" font-weight="700" text-anchor="middle">15.08.2025 · LETTER 1</text>
+    <rect x="0" y="56" width="212" height="176" rx="10" fill="#101d2d" stroke="#264b48"/>
+    <text x="14" y="80" fill="#ffffff" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="700">Dr. Tobias Schelinski</text>
+    <text x="14" y="99" fill="#89a5c0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11">Partner (2010) · University Lecturer</text>
+    <text x="14" y="122" fill="#6ee7b7" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, 'SFMono-Regular', monospace" font-size="10.8" font-weight="700">Word 365 · XMP 9.1 (2023)</text>
+    <text x="14" y="139" fill="#b9cce0" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, 'SFMono-Regular', monospace" font-size="10.2">Dok.-Nr. 42282474 · 76s build</text>
+    <text x="14" y="164" fill="#dce8f5" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.5">Proves modern 2023 XMP</text>
+    <text x="14" y="180" fill="#dce8f5" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.5">export already existed in the</text>
+    <text x="14" y="196" fill="#dce8f5" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.5">same Hamburg office 47d</text>
+    <text x="14" y="212" fill="#dce8f5" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.5">before the October leak.</text>
+  </g>
+
+  <!-- Milestone 3: Oct 1, 2025 19:58 Anlage 1 -->
+  <g transform="translate(494, 72)">
+    <circle cx="106" cy="34" r="9" fill="#240e14" stroke="#ef4444" stroke-width="2.5">
+      <animate attributeName="r" values="7.5;11;7.5" dur="2.2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="106" y="14" fill="#ff8a8a" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, 'SFMono-Regular', monospace" font-size="11" font-weight="700" text-anchor="middle">01.10.2025 19:58 · ANLAGE 1</text>
+    <rect x="0" y="56" width="218" height="176" rx="10" fill="#151828" stroke="#ef4444" stroke-width="1.4"/>
+    <text x="14" y="80" fill="#ffffff" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="700">830 Pages Built in 36s</text>
+    <text x="14" y="102" fill="#ff8a8a" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, 'SFMono-Regular', monospace" font-size="10.8" font-weight="700">Aspose.PDF 20.8 (1,876d)</text>
+    <text x="14" y="119" fill="#b9cce0" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, 'SFMono-Regular', monospace" font-size="10.2">+ Adobe XMP 5.6 (2016/11/11)</text>
+    <text x="14" y="142" fill="#ffffff" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, 'SFMono-Regular', monospace" font-size="13" font-weight="800">1,054,182 LIVE CHARS</text>
+    <text x="14" y="159" fill="#f5b7b1" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, 'SFMono-Regular', monospace" font-size="10.2">124,609 words under 986 boxes</text>
+    <text x="14" y="182" fill="#79c9df" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, 'SFMono-Regular', monospace" font-size="10.8" font-weight="700">uuid:b7a76532-27cb...</text>
+    <text x="14" y="199" fill="#b9cce0" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, 'SFMono-Regular', monospace" font-size="10.2">8 Two-Hand /UID pages +</text>
+    <text x="14" y="216" fill="#b9cce0" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, 'SFMono-Regular', monospace" font-size="10.2">p.448 '08-1' slip (0.0003 pt)</text>
+  </g>
+
+  <!-- Milestone 4: Oct 1, 2025 20:08 (+577s) Signed Letter 2 -->
+  <g transform="translate(730, 72)">
+    <circle cx="110" cy="34" r="9" fill="#231a0d" stroke="#dfbd86" stroke-width="2.5">
+      <animate attributeName="r" values="7.5;11;7.5" dur="2.2s" begin="0.6s" repeatCount="indefinite"/>
+    </circle>
+    <text x="110" y="14" fill="#dfbd86" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, 'SFMono-Regular', monospace" font-size="11" font-weight="700" text-anchor="middle">20:08 (+577s) · LETTER 2</text>
+    <rect x="0" y="56" width="222" height="176" rx="10" fill="#151b29" stroke="#dfbd86" stroke-width="1.4"/>
+    <text x="14" y="80" fill="#ffffff" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="700">Dr. Patrick V. Zurheide</text>
+    <text x="14" y="98" fill="#dfbd86" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11">Salary Partner (273d) · beA QES</text>
+    <text x="14" y="119" fill="#ff9494" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, 'SFMono-Regular', monospace" font-size="10.6" font-weight="700">DocsCorp PDF + XMP 5.6 CVE</text>
+    <text x="14" y="136" fill="#b9cce0" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, 'SFMono-Regular', monospace" font-size="10.2">2s export · (42603633.1) draft</text>
+    <text x="14" y="157" fill="#79c9df" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, 'SFMono-Regular', monospace" font-size="10.8" font-weight="700">uuid:b7a744e7 (p=1/65,536)</text>
+    <text x="14" y="177" fill="#ffe0a3" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, 'SFMono-Regular', monospace" font-size="10.6" font-weight="700">dc:creator: A.Kusch (-229)</text>
+    <text x="14" y="194" fill="#b9cce0" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, 'SFMono-Regular', monospace" font-size="10">Shared multi-partner IT-Recht</text>
+    <text x="14" y="210" fill="#b9cce0" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, 'SFMono-Regular', monospace" font-size="10">hub · p.zurheode typo</text>
+  </g>
+
+  <!-- Milestone 5: Aug-Dec 2026 Art. 17 Cover-Up -->
+  <g transform="translate(968, 72)">
+    <circle cx="99" cy="34" r="9" fill="#240e14" stroke="#ef4444" stroke-width="2.5"/>
+    <text x="99" y="14" fill="#ff8a8a" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, 'SFMono-Regular', monospace" font-size="11" font-weight="700" text-anchor="middle">2026 · ART. 17 CAMPAIGN</text>
+    <rect x="0" y="56" width="198" height="176" rx="10" fill="#101d2d" stroke="#522632"/>
+    <text x="14" y="80" fill="#ffffff" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="700">Censorship Over Fix</text>
+    <text x="14" y="103" fill="#ff9494" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, 'SFMono-Regular', monospace" font-size="10.5" font-weight="700">"unterhaltsame Nachricht"</text>
+    <text x="14" y="121" fill="#b9cce0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.2">Dr. Zurheide calls 1.05M-char</text>
+    <text x="14" y="137" fill="#b9cce0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.2">breach notice "entertaining".</text>
+    <text x="14" y="161" fill="#dfbd86" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, 'SFMono-Regular', monospace" font-size="10.5" font-weight="700">4 Months of Art. 17 DSGVO</text>
+    <text x="14" y="179" fill="#b9cce0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.2">Both doctors file personal</text>
+    <text x="14" y="195" fill="#b9cce0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.2">Google delisting notices;</text>
+    <text x="14" y="211" fill="#b9cce0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.2">0 Steam victims notified.</text>
+  </g>
+
+  <!-- Bottom Multi-Partner Blast Radius Callout Strip -->
+  <rect x="34" y="314" width="1132" height="68" rx="9" fill="#112134" stroke="#2f4d6b"/>
+  <circle cx="56" cy="348" r="5" fill="#dfbd86">
+    <animate attributeName="opacity" values="0.35;1;0.35" dur="2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="72" y="336" fill="#f0f6fc" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700">MULTI-PARTNER WORKSTATION BLAST RADIUS (Andrea Kusch / &lt;dc:creator&gt;A.Kusch&lt;/dc:creator&gt;, Hamburg Secretariat -229):</text>
+  <text x="72" y="354" fill="#9fc0de" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.5">A Partner Assistant PC serves multiple Hamburg IT-Recht &amp; Datenschutz partners. Running 2016 Adobe XMP (APSB21-65) and retired DocsCorp PDF</text>
+  <text x="72" y="370" fill="#9fc0de" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.5">exposes practice-wide filings. Legal liability rests 100% on Taylor Wessing LLP, Valve Corporation &amp; signing partners (eIDAS Art. 25(2), GDPR Art. 24 &amp; 32).</text>
+</svg>

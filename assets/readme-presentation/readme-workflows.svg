@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="Three animated PDFWitness v2.0 forensic workflows: X-Ray Layer Peel, 29+ CVE Exposure Clock, and eIDAS QES + UUID Correlation.">
+  <title>PDFWitness v2.0 Universal Forensic Workflows</title>
+  <rect width="1200" height="340" rx="14" fill="#09131e"/>
+  <rect x="0.5" y="0.5" width="1199" height="339" rx="14" fill="none" stroke="#284057"/>
+
+  <!-- CARD 1: 60FPS X-RAY & 200-DPI BURN -->
+  <g transform="translate(22, 22)">
+    <rect width="368" height="296" rx="11" fill="#0f1e2f" stroke="#2b455f"/>
+    <text x="20" y="30" fill="#79c9df" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, 'SFMono-Regular', monospace" font-size="11" font-weight="700">WORKFLOW 01 · 7 FAILURE MODES</text>
+    <text x="20" y="54" fill="#f0f6fc" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="700">X-Ray Peel &amp; 200-DPI True Burn</text>
+
+    <!-- Mini interactive visual -->
+    <rect x="20" y="74" width="328" height="142" rx="8" fill="#091420" stroke="#22384e"/>
+    <text x="34" y="98" fill="#8aa3bc" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, 'SFMono-Regular', monospace" font-size="10">ACTION A (--unmask): FORENSIC PEEL</text>
+    <rect x="34" y="108" width="298" height="28" rx="4" fill="#281219" stroke="#ef4444" stroke-dasharray="3 2"/>
+    <text x="44" y="126" fill="#ff9494" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, 'SFMono-Regular', monospace" font-size="11" font-weight="700">steam_id: 7656119804... [LEAKED]</text>
+    <rect x="34" y="108" width="298" height="28" rx="4" fill="#070b10" stroke="#3c556e">
+      <animate attributeName="width" values="298;42;42;298" keyTimes="0;0.4;0.75;1" dur="5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.96;0.25;0.25;0.96" keyTimes="0;0.4;0.75;1" dur="5s" repeatCount="indefinite"/>
+    </rect>
+
+    <text x="34" y="160" fill="#8aa3bc" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, 'SFMono-Regular', monospace" font-size="10">ACTION B (--true-redact): 200-DPI RASTER</text>
+    <rect x="34" y="170" width="298" height="28" rx="4" fill="#0b261f" stroke="#10b981"/>
+    <circle cx="50" cy="184" r="4" fill="#34d399">
+      <animate attributeName="opacity" values="0.4;1;0.4" dur="2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="62" y="188" fill="#6ee7b7" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, 'SFMono-Regular', monospace" font-size="11" font-weight="700">SELF-AUDIT: 0 CHARS · XMP SCRUBBED</text>
+
+    <text x="20" y="244" fill="#b8cbe0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.5">Exposes vector boxes, /FRM* forms, CropBox</text>
+    <text x="20" y="263" fill="#b8cbe0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.5">margins, 3 Tr invisible ink, and &lt;1pt slips.</text>
+  </g>
+
+  <!-- CARD 2: 29+ CVE & ANIMATED EXPOSURE CLOCK -->
+  <g transform="translate(416, 22)">
+    <rect width="368" height="296" rx="11" fill="#0f1e2f" stroke="#2b455f"/>
+    <text x="20" y="30" fill="#dfbd86" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, 'SFMono-Regular', monospace" font-size="11" font-weight="700">WORKFLOW 02 · NVD &amp; VENDOR LINKS</text>
+    <text x="20" y="54" fill="#f0f6fc" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="700">29+ PDF CVEs &amp; Dynamic Age</text>
+
+    <rect x="20" y="74" width="328" height="142" rx="8" fill="#091420" stroke="#22384e"/>
+    <!-- Bar 1 -->
+    <text x="34" y="96" fill="#f8b4b4" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, 'SFMono-Regular', monospace" font-size="10" font-weight="700">Adobe XMP 5.6 · APSB21-65 (CVSS 7.8)</text>
+    <text x="332" y="96" fill="#ef4444" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, 'SFMono-Regular', monospace" font-size="10" font-weight="700" text-anchor="end">3,246 d</text>
+    <rect x="34" y="103" width="298" height="9" rx="4.5" fill="#182738"/>
+    <rect x="34" y="103" width="298" height="9" rx="4.5" fill="#ef4444">
+      <animate attributeName="width" values="30;298;298;30" keyTimes="0;0.35;0.85;1" dur="5.5s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- Bar 2 -->
+    <text x="34" y="133" fill="#fde68a" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, 'SFMono-Regular', monospace" font-size="10" font-weight="700">Aspose.PDF 20.8 · CVE-2021-24112</text>
+    <text x="332" y="133" fill="#dfbd86" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, 'SFMono-Regular', monospace" font-size="10" font-weight="700" text-anchor="end">1,876 d</text>
+    <rect x="34" y="140" width="298" height="9" rx="4.5" fill="#182738"/>
+    <rect x="34" y="140" width="174" height="9" rx="4.5" fill="#f59e0b">
+      <animate attributeName="width" values="20;174;174;20" keyTimes="0;0.4;0.85;1" dur="5.5s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- Bar 3 -->
+    <text x="34" y="170" fill="#9be7ff" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, 'SFMono-Regular', monospace" font-size="10" font-weight="700">DocsCorp PDF EOL · A.Kusch Hub</text>
+    <text x="332" y="170" fill="#79c9df" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, 'SFMono-Regular', monospace" font-size="10" font-weight="700" text-anchor="end">1,645 d</text>
+    <rect x="34" y="177" width="298" height="9" rx="4.5" fill="#182738"/>
+    <rect x="34" y="177" width="152" height="9" rx="4.5" fill="#79c9df">
+      <animate attributeName="width" values="18;152;152;18" keyTimes="0;0.45;0.85;1" dur="5.5s" repeatCount="indefinite"/>
+    </rect>
+    <text x="34" y="204" fill="#7d97b2" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, 'SFMono-Regular', monospace" font-size="9.5">Formula: Compile Date - SDK Build / Patch Date</text>
+
+    <text x="20" y="244" fill="#b8cbe0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.5">Separates /Root XMP from logo assets and links</text>
+    <text x="20" y="263" fill="#b8cbe0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.5">every hit to NIST NVD, MITRE &amp; vendor bulletins.</text>
+  </g>
+
+  <!-- CARD 3: ASN.1 PKCS#7 / eIDAS & BUNDLE CORRELATION -->
+  <g transform="translate(810, 22)">
+    <rect width="368" height="296" rx="11" fill="#0f1e2f" stroke="#2b455f"/>
+    <text x="20" y="30" fill="#34d399" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, 'SFMono-Regular', monospace" font-size="11" font-weight="700">WORKFLOW 03 · CRYPTO &amp; PROVENANCE</text>
+    <text x="20" y="54" fill="#f0f6fc" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="700">eIDAS QES &amp; 16-Bit UUID Link</text>
+
+    <rect x="20" y="74" width="328" height="142" rx="8" fill="#091420" stroke="#22384e"/>
+    <!-- Two correlated nodes -->
+    <rect x="32" y="88" width="124" height="52" rx="6" fill="#13253a" stroke="#395a7a"/>
+    <text x="42" y="107" fill="#f0f6fc" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, 'SFMono-Regular', monospace" font-size="10" font-weight="700">Anlage1.pdf</text>
+    <text x="42" y="122" fill="#79c9df" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, 'SFMono-Regular', monospace" font-size="10">uuid:b7a76532</text>
+    <text x="42" y="134" fill="#88a2bc" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, 'SFMono-Regular', monospace" font-size="9">19:58:41 (+02)</text>
+
+    <rect x="212" y="88" width="124" height="52" rx="6" fill="#13253a" stroke="#395a7a"/>
+    <text x="222" y="107" fill="#f0f6fc" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, 'SFMono-Regular', monospace" font-size="10" font-weight="700">Letter2.pdf</text>
+    <text x="222" y="122" fill="#79c9df" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, 'SFMono-Regular', monospace" font-size="10">uuid:b7a744e7</text>
+    <text x="222" y="134" fill="#88a2bc" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, 'SFMono-Regular', monospace" font-size="9">20:08:18 (+577s)</text>
+
+    <!-- Animated pulse bridge -->
+    <path d="M156 114H212" stroke="#dfbd86" stroke-width="2" stroke-dasharray="4 3"/>
+    <circle cx="184" cy="114" r="5" fill="#dfbd86">
+      <animate attributeName="r" values="3.5;6.5;3.5" dur="2s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.5;1;0.5" dur="2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="184" y="156" fill="#dfbd86" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, 'SFMono-Regular', monospace" font-size="10" font-weight="700" text-anchor="middle">p = 1 / 65,536 (0.0015%)</text>
+
+    <rect x="32" y="168" width="304" height="34" rx="5" fill="#0c2420" stroke="#10b981"/>
+    <text x="44" y="189" fill="#6ee7b7" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, 'SFMono-Regular', monospace" font-size="10.2" font-weight="700">PKCS#7 / eIDAS QES · SHA-256 · CVE-2021-44707</text>
+
+    <text x="20" y="244" fill="#b8cbe0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.5">Verifies X.509v3 chains, German beA / ISIS-MTT</text>
+    <text x="20" y="263" fill="#b8cbe0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.5">roles, /ByteRange digests &amp; Shadow Attacks.</text>
+  </g>
+</svg>

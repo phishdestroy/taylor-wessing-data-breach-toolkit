@@ -1,0 +1,208 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-labelledby="heroTitle heroDesc">
+  <title id="heroTitle">Taylor Wessing &amp; Valve GDPR PDF Breach Auditor - PDFWitness v2.0</title>
+  <desc id="heroDesc">Animated X-Ray forensic scanner peeling fake Aspose vector redactions to reveal 1,054,182 live characters, 3,246-day-old Adobe XMP CVE-2021-36050 on A.Kusch hub, and 16-bit uuid:b7a7 correlation.</desc>
+  <defs>
+    <pattern id="hGrid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" fill="none" stroke="#22384d" stroke-width="0.7" opacity="0.38"/>
+    </pattern>
+    <radialGradient id="cyanGlow" cx="74%" cy="48%" r="44%">
+      <stop offset="0%" stop-color="#79c9df" stop-opacity="0.16"/>
+      <stop offset="60%" stop-color="#d4574a" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#08111a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="laserGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#79c9df" stop-opacity="0"/>
+      <stop offset="15%" stop-color="#79c9df" stop-opacity="0.95"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="1"/>
+      <stop offset="85%" stop-color="#79c9df" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#79c9df" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="laserWash" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#79c9df" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#79c9df" stop-opacity="0.22"/>
+    </linearGradient>
+    <clipPath id="heroClip">
+      <rect x="1" y="1" width="1198" height="438" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#heroClip)">
+    <rect width="1200" height="440" fill="#08111a"/>
+    <rect width="1200" height="440" fill="url(#hGrid)"/>
+    <rect width="1200" height="440" fill="url(#cyanGlow)"/>
+    <rect x="0" y="0" width="4" height="440" fill="#79c9df" opacity="0.85"/>
+
+    <!-- LEFT COLUMN: Thesis & Live Forensic Metrics -->
+    <g transform="translate(44, 38)">
+      <!-- Eyebrow pill -->
+      <rect x="0" y="0" width="452" height="28" rx="14" fill="#132234" stroke="#2f4b66"/>
+      <circle cx="16" cy="14" r="4" fill="#ef4444">
+        <animate attributeName="opacity" values="0.35;1;0.35" dur="1.8s" repeatCount="indefinite"/>
+      </circle>
+      <text x="29" y="18" fill="#9fd7e8" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, 'SFMono-Regular', monospace" font-size="11.5" font-weight="700" letter-spacing="0.6">PHISHDESTROY · TAYLOR WESSING &amp; VALVE AUDIT</text>
+
+      <!-- Main Display Headline -->
+      <text x="0" y="88" fill="#f2f7fc" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="44" font-weight="800" letter-spacing="-0.6">A black box</text>
+      <text x="0" y="140" fill="#79c9df" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="44" font-weight="800" letter-spacing="-0.6">is not redaction.</text>
+
+      <text x="0" y="182" fill="#c2d3e3" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="500">Unmask cosmetic PDF overlays, verify eIDAS QES signatures,</text>
+      <text x="0" y="206" fill="#c2d3e3" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="500">and expose unpatched 2016 SDK CVEs locally in memory.</text>
+
+      <path d="M0 232H515" stroke="#243a4f" stroke-width="1.2"/>
+
+      <!-- 3 Live Telemetry Counters -->
+      <g transform="translate(0, 252)">
+        <rect x="0" y="0" width="168" height="78" rx="8" fill="#0e1b2a" stroke="#4c232e"/>
+        <text x="13" y="22" fill="#f28b82" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, 'SFMono-Regular', monospace" font-size="10.2" font-weight="700">FAKE REDACTION LEAK</text>
+        <text x="13" y="50" fill="#ffffff" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, 'SFMono-Regular', monospace" font-size="21" font-weight="800">1,054,182</text>
+        <text x="13" y="67" fill="#8ea4ba" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, 'SFMono-Regular', monospace" font-size="10">live chars · 36s build</text>
+
+        <rect x="178" y="0" width="168" height="78" rx="8" fill="#0e1b2a" stroke="#5a3e20"/>
+        <text x="191" y="22" fill="#dfbd86" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, 'SFMono-Regular', monospace" font-size="10.2" font-weight="700">CVE-2021-36050 AGE</text>
+        <text x="191" y="50" fill="#dfbd86" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, 'SFMono-Regular', monospace" font-size="21" font-weight="800">3,246 days</text>
+        <text x="191" y="67" fill="#8ea4ba" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, 'SFMono-Regular', monospace" font-size="10">1,506d unpatched XMP</text>
+
+        <rect x="356" y="0" width="168" height="78" rx="8" fill="#0e1b2a" stroke="#274b63"/>
+        <text x="369" y="22" fill="#79c9df" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, 'SFMono-Regular', monospace" font-size="10.2" font-weight="700">A.KUSCH HUB · UUID</text>
+        <text x="369" y="50" fill="#79c9df" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, 'SFMono-Regular', monospace" font-size="21" font-weight="800">1 / 65,536</text>
+        <text x="369" y="67" fill="#8ea4ba" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, 'SFMono-Regular', monospace" font-size="10">uuid:b7a7 · +577s gap</text>
+      </g>
+    </g>
+
+    <!-- RIGHT COLUMN: Animated X-Ray PDF Decomposer & Live Module Stack -->
+    <g transform="translate(596, 34)">
+      <!-- Live PDF Sheet Card (296x326) -->
+      <rect x="10" y="14" width="296" height="326" rx="12" fill="#0d1a29" stroke="#274059"/>
+      <rect x="0" y="0" width="296" height="326" rx="12" fill="#102033" stroke="#3c5d7c" stroke-width="1.4"/>
+
+      <!-- Document Window Top Bar -->
+      <rect x="1" y="1" width="294" height="34" rx="11" fill="#162a42"/>
+      <circle cx="18" cy="18" r="4.2" fill="#ef4444"/>
+      <circle cx="32" cy="18" r="4.2" fill="#f59e0b"/>
+      <circle cx="46" cy="18" r="4.2" fill="#10b981"/>
+      <text x="64" y="22" fill="#b7cde2" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, 'SFMono-Regular', monospace" font-size="11" font-weight="700">VAL24.D1000 · X-RAY PEEL</text>
+
+      <!-- Underlying Exposed Text Layer (Always underneath the peeling black boxes!) -->
+      <g transform="translate(18, 52)">
+        <text x="0" y="12" fill="#7f9bb5" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, 'SFMono-Regular', monospace" font-size="10.5">Art. 15 DSGVO · Dok.-Nr. 42603633.1</text>
+        <rect x="0" y="22" width="210" height="5" rx="2.5" fill="#274058"/>
+        <rect x="0" y="34" width="175" height="5" rx="2.5" fill="#274058"/>
+
+        <!-- Secret Slot 1 (Peels away!) -->
+        <rect x="0" y="52" width="260" height="32" rx="5" fill="#29121a" stroke="#ef4444" stroke-width="1" stroke-dasharray="3 2"/>
+        <text x="9" y="66" fill="#ff8a8a" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, 'SFMono-Regular', monospace" font-size="10.5" font-weight="700">victim_steam: [UNREDACTED_PII]</text>
+        <text x="9" y="79" fill="#f5b7b1" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, 'SFMono-Regular', monospace" font-size="9.8">ip: 185.xx.xx.42 · 959 /__aspose</text>
+
+        <rect x="0" y="96" width="230" height="5" rx="2.5" fill="#274058"/>
+
+        <!-- Secret Slot 2 (Peels away!) -->
+        <rect x="0" y="112" width="260" height="32" rx="5" fill="#2a1e10" stroke="#dfbd86" stroke-width="1" stroke-dasharray="3 2"/>
+        <text x="9" y="126" fill="#ffe0a3" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, 'SFMono-Regular', monospace" font-size="10.5" font-weight="700">Adobe XMP 5.6 (2016/11/11)</text>
+        <text x="9" y="139" fill="#dfbd86" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, 'SFMono-Regular', monospace" font-size="9.8">APSB21-65 · CVE-2021-36050 (7.8)</text>
+
+        <rect x="0" y="156" width="195" height="5" rx="2.5" fill="#274058"/>
+
+        <!-- Secret Slot 3 (Peels away!) -->
+        <rect x="0" y="172" width="260" height="32" rx="5" fill="#102738" stroke="#79c9df" stroke-width="1" stroke-dasharray="3 2"/>
+        <text x="9" y="186" fill="#9be7ff" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, 'SFMono-Regular', monospace" font-size="10.5" font-weight="700">dc:creator: A.Kusch · DocsCorp</text>
+        <text x="9" y="199" fill="#79c9df" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, 'SFMono-Regular', monospace" font-size="9.8">p.zurheode · uuid:b7a744e7 (2s)</text>
+
+        <!-- Bottom Status Footer inside Document -->
+        <rect x="0" y="220" width="260" height="36" rx="6" fill="#0b1623" stroke="#28435c"/>
+        <circle cx="15" cy="238" r="4" fill="#34d399">
+          <animate attributeName="opacity" values="0.3;1;0.3" dur="2s" repeatCount="indefinite"/>
+        </circle>
+        <text x="27" y="235" fill="#d9e8f6" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, 'SFMono-Regular', monospace" font-size="10" font-weight="700">SPACEBAR X-RAY: ACTIVE (0ms)</text>
+        <text x="27" y="248" fill="#819db8" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, 'SFMono-Regular', monospace" font-size="9.5">re f -&gt; re n · zero network I/O</text>
+
+        <!-- COSMETIC BLACK VECTOR BARS (Animated Sliding & Fading Peel!) -->
+        <g>
+          <animateTransform attributeName="transform" type="translate"
+            values="0 0; 0 0; 26 -6; 26 -6; 0 0"
+            keyTimes="0; 0.18; 0.34; 0.78; 0.94" dur="6.4s" repeatCount="indefinite"/>
+          <animate attributeName="opacity"
+            values="1; 1; 0.08; 0.08; 1"
+            keyTimes="0; 0.18; 0.34; 0.78; 0.94" dur="6.4s" repeatCount="indefinite"/>
+          <rect x="-1" y="51" width="262" height="34" rx="4" fill="#070b10" stroke="#33485e"/>
+          <text x="130" y="72" fill="#9fb4c8" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, 'SFMono-Regular', monospace" font-size="10.5" font-weight="700" text-anchor="middle">BLACK VECTOR MASK (re f)</text>
+        </g>
+
+        <g>
+          <animateTransform attributeName="transform" type="translate"
+            values="0 0; 0 0; 26 -6; 26 -6; 0 0"
+            keyTimes="0; 0.30; 0.46; 0.80; 0.96" dur="6.4s" repeatCount="indefinite"/>
+          <animate attributeName="opacity"
+            values="1; 1; 0.08; 0.08; 1"
+            keyTimes="0; 0.30; 0.46; 0.80; 0.96" dur="6.4s" repeatCount="indefinite"/>
+          <rect x="-1" y="111" width="262" height="34" rx="4" fill="#070b10" stroke="#33485e"/>
+          <text x="130" y="132" fill="#9fb4c8" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, 'SFMono-Regular', monospace" font-size="10.5" font-weight="700" text-anchor="middle">UNSCRUBBED ROOT XMP</text>
+        </g>
+
+        <g>
+          <animateTransform attributeName="transform" type="translate"
+            values="0 0; 0 0; 26 -6; 26 -6; 0 0"
+            keyTimes="0; 0.42; 0.58; 0.82; 0.98" dur="6.4s" repeatCount="indefinite"/>
+          <animate attributeName="opacity"
+            values="1; 1; 0.08; 0.08; 1"
+            keyTimes="0; 0.42; 0.58; 0.82; 0.98" dur="6.4s" repeatCount="indefinite"/>
+          <rect x="-1" y="171" width="262" height="34" rx="4" fill="#070b10" stroke="#33485e"/>
+          <text x="130" y="192" fill="#9fb4c8" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, 'SFMono-Regular', monospace" font-size="10.5" font-weight="700" text-anchor="middle">DMS &amp; AUTHOR METADATA</text>
+        </g>
+      </g>
+
+      <!-- Animated Sweeping X-Ray Laser Beam -->
+      <g>
+        <animateTransform attributeName="transform" type="translate"
+          values="0 46; 0 268; 0 268; 0 46"
+          keyTimes="0; 0.62; 0.82; 1" dur="6.4s" repeatCount="indefinite"/>
+        <animate attributeName="opacity"
+          values="0.95; 0.95; 0.2; 0.95"
+          keyTimes="0; 0.62; 0.82; 1" dur="6.4s" repeatCount="indefinite"/>
+        <rect x="6" y="-18" width="284" height="18" fill="url(#laserWash)"/>
+        <rect x="4" y="0" width="288" height="2.6" fill="url(#laserGrad)"/>
+      </g>
+
+      <!-- Connector Lines & 3 Right-Side Forensic Verdict Nodes (x=324..562) -->
+      <path d="M296 120H324M296 182H324M296 244H324" stroke="#3a5975" stroke-width="1.4" stroke-dasharray="3 3"/>
+
+      <!-- Node 1 -->
+      <g transform="translate(324, 84)">
+        <rect width="236" height="68" rx="9" fill="#101e2f" stroke="#2f4963"/>
+        <rect width="236" height="68" rx="9" fill="none" stroke="#ef4444" stroke-width="1.6">
+          <animate attributeName="opacity" values="0.15;1;0.9;0.15" keyTimes="0;0.28;0.75;1" dur="6.4s" repeatCount="indefinite"/>
+        </rect>
+        <text x="14" y="23" fill="#ff8a8a" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, 'SFMono-Regular', monospace" font-size="11" font-weight="700">01 · COSMETIC VECTOR MASK</text>
+        <text x="14" y="42" fill="#e6eff8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">Aspose.PDF 20.8 /__aspose</text>
+        <text x="14" y="58" fill="#8ea6be" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, 'SFMono-Regular', monospace" font-size="10.5">124,609 words left copyable</text>
+      </g>
+
+      <!-- Node 2 -->
+      <g transform="translate(324, 162)">
+        <rect width="236" height="68" rx="9" fill="#101e2f" stroke="#2f4963"/>
+        <rect width="236" height="68" rx="9" fill="none" stroke="#dfbd86" stroke-width="1.6">
+          <animate attributeName="opacity" values="0.15;0.2;1;0.15" keyTimes="0;0.28;0.52;1" dur="6.4s" repeatCount="indefinite"/>
+        </rect>
+        <text x="14" y="23" fill="#dfbd86" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, 'SFMono-Regular', monospace" font-size="11" font-weight="700">02 · CRITICAL SDK CVE (7.8)</text>
+        <text x="14" y="42" fill="#e6eff8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">APSB21-65 · CVE-2021-36050</text>
+        <text x="14" y="58" fill="#8ea6be" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, 'SFMono-Regular', monospace" font-size="10.5">Annex + Signed Partner Letter</text>
+      </g>
+
+      <!-- Node 3 -->
+      <g transform="translate(324, 240)">
+        <rect width="236" height="68" rx="9" fill="#101e2f" stroke="#2f4963"/>
+        <rect width="236" height="68" rx="9" fill="none" stroke="#79c9df" stroke-width="1.6">
+          <animate attributeName="opacity" values="0.15;0.2;0.95;0.15" keyTimes="0;0.42;0.68;1" dur="6.4s" repeatCount="indefinite"/>
+        </rect>
+        <text x="14" y="23" fill="#79c9df" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, 'SFMono-Regular', monospace" font-size="11" font-weight="700">03 · eIDAS &amp; WORKSTATION HUB</text>
+        <text x="14" y="42" fill="#e6eff8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">Dr. Zurheide · A.Kusch Hub</text>
+        <text x="14" y="58" fill="#8ea6be" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, 'SFMono-Regular', monospace" font-size="10.5">DocsCorp EOL · 200-DPI 0-Leak</text>
+      </g>
+    </g>
+
+    <!-- Bottom Forensic Ribbon -->
+    <path d="M36 396H1164" stroke="#23384d" stroke-width="1.2"/>
+    <text x="44" y="419" fill="#8fb2cf" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, 'SFMono-Regular', monospace" font-size="11.5" font-weight="700" letter-spacing="0.8">INSPECT STREAM LAYERS  /  VERIFY PKCS#7 &amp; eIDAS QES  /  AUDIT 29+ PDF CVEs  /  BURN AT 200 DPI</text>
+    <text x="1156" y="419" fill="#34d399" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, 'SFMono-Regular', monospace" font-size="11.5" font-weight="700" text-anchor="end">CSP: connect-src 'none'</text>
+  </g>
+  <rect x="0.5" y="0.5" width="1199" height="439" rx="14" fill="none" stroke="#2c455d"/>
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="196" height="30" viewBox="0 0 196 30" role="img" aria-label="100% Offline · CSP Locked">
+  <title>100% Offline · CSP Locked</title>
+  <rect x="0.5" y="0.5" width="195" height="29" rx="5" fill="#102033" stroke="#35506b" stroke-opacity="0.85"/>
+  <circle cx="14" cy="15" r="3" fill="#34d399"><animate attributeName="opacity" values="0.45;1;0.45" dur="2.2s" repeatCount="indefinite"/></circle>
+  <text x="25" y="19" fill="#dce9f5" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="0.2">100% Offline · CSP Locked</text>
+</svg>
