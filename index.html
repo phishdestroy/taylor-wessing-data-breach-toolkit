@@ -14,8 +14,8 @@
   <link rel="icon" type="image/png" sizes="192x192" href="./assets/icon-192.png">
   <link rel="apple-touch-icon" sizes="180x180" href="./assets/apple-touch-icon.png">
   <link rel="manifest" href="./manifest.webmanifest">
-  <title>PDFWitness v2.0 — Offline PDF Forensics, CVE &amp; Redaction Auditor</title>
-  <meta name="description" id="metaDescription" content="Audit any PDF 100% offline: verify PKCS#7/eIDAS QES signatures &amp; ByteRange SHA-256, detect 29+ PDF SDK CVEs (APSB21-65), map SVG provenance &amp; peel fake redactions.">
+  <title>Taylor Wessing &amp; Valve GDPR Leak Auditor — PDFWitness v2.0 Offline PDF, eIDAS &amp; CVE Forensics</title>
+  <meta name="description" id="metaDescription" content="100% offline PDF forensics &amp; redaction auditor (Taylor Wessing / Valve GDPR Art. 15 benchmark): verify PKCS#7/eIDAS QES signatures, 29+ PDF CVEs (APSB21-65), SVG provenance &amp; X-Ray fake redactions.">
   <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
   <meta name="keywords" content="PDF forensics, PDF redaction auditor, fake PDF redaction, PKCS#7 eIDAS signature verifier, ByteRange Shadow Attack CVE-2021-44707, Adobe XMP APSB21-65 CVE-2021-36050, Aspose.PDF 20.8, DocsCorp PDF metadata leak, GDPR Art 15 data breach, Taylor Wessing PDF redaction, Dr Tobias Schelinski, Dr Patrick Vincent Zurheide, Valve GDPR leak, PDF provenance graph, offline PDF CVE scanner">
   <meta name="author" content="PhishDestroy Open-Source DFIR Project">
@@ -39,8 +39,8 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="PDFWitness v2.0">
   <meta property="og:url" id="ogUrl" content="https://phishdestroy.github.io/taylor-wessing-data-breach-toolkit/">
-  <meta property="og:title" id="ogTitle" content="PDFWitness v2.0 — Offline PDF Forensics, PKCS#7/eIDAS Signature &amp; CVE Auditor">
-  <meta property="og:description" id="ogDescription" content="Audit any PDF 100% offline in browser memory: verify PKCS#7/eIDAS signatures &amp; ByteRange hashes, build interactive SVG provenance graphs, detect 29+ PDF SDK &amp; structural CVEs (APSB21-65, Ghostscript, JBIG2, Shadow Attacks), and peel fake black redactions live.">
+  <meta property="og:title" id="ogTitle" content="Taylor Wessing &amp; Valve GDPR Leak Forensic Suite — PDFWitness v2.0 Offline PDF, eIDAS &amp; CVE Auditor">
+  <meta property="og:description" id="ogDescription" content="Unmask fake Aspose vector redactions (1,054,182 leaked chars), verify PKCS#7/eIDAS QES signatures, and audit 29+ PDF CVEs (3,246-day Adobe XMP APSB21-65 &amp; retired DocsCorp PDF on A.Kusch hub) 100% offline.">
   <meta property="og:image" content="https://phishdestroy.github.io/taylor-wessing-data-breach-toolkit/assets/og-card.png">
   <meta property="og:image:secure_url" content="https://phishdestroy.github.io/taylor-wessing-data-breach-toolkit/assets/og-card.png">
   <meta property="og:image:type" content="image/png">
@@ -64,8 +64,8 @@
   <meta property="og:locale:alternate" content="ja_JP">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:url" id="twitterUrl" content="https://phishdestroy.github.io/taylor-wessing-data-breach-toolkit/">
-  <meta name="twitter:title" id="twitterTitle" content="PDFWitness v2.0 — Offline PDF Signature, Provenance Graph, CVE &amp; Redaction Forensics">
-  <meta name="twitter:description" id="twitterDescription" content="Zero-network PDF DFIR workbench &amp; PyMuPDF CLI: ASN.1 X.509/eIDAS verifier, SVG provenance graph, 29+ engine &amp; structural CVEs, and Spacebar X-Ray Peel.">
+  <meta name="twitter:title" id="twitterTitle" content="Taylor Wessing &amp; Valve GDPR Leak Auditor — PDFWitness v2.0 Offline PDF &amp; CVE Forensics">
+  <meta name="twitter:description" id="twitterDescription" content="100% offline PDF DFIR suite: unmask fake black vector boxes, verify eIDAS QES ByteRange SHA-256, and audit 29+ PDF CVEs (3,246-day Adobe XMP APSB21-65 &amp; DocsCorp EOL).">
   <meta name="twitter:image" content="https://phishdestroy.github.io/taylor-wessing-data-breach-toolkit/assets/og-card.png">
   <meta name="twitter:image:alt" content="PDFWitness v2.0 7-layer PDF binary stream &amp; PKCS#7/eIDAS signature forensic benchmark">
   <link rel="alternate" type="text/plain" href="./llms.txt" title="LLM Context Summary (llms.txt)">
@@ -244,7 +244,7 @@
     ]
   }
   </script>
-  <link rel="stylesheet" href="./css/pdfwitness.css?v=2.0.2">
+  <link rel="stylesheet" href="./css/pdfwitness.css?v=2.0.3">
 </head>
 <body id="top">
   <!-- 1. TgWitness Glass Topbar -->
@@ -1198,13 +1198,13 @@
 
   <script src="./lib/pdf.min.js"></script>
   <script src="./lib/pdf-lib.min.js"></script>
-  <script src="./js/pdfwitness-i18n.js?v=2.0.2"></script>
-  <script src="./js/pdfwitness-i18n-extra.js?v=2.0.2"></script>
-  <script src="./js/pdfwitness-crypto-asn1.js?v=2.0.2"></script>
-  <script src="./js/pdfwitness-rules.js?v=2.0.2"></script>
-  <script src="./js/pdfwitness-engine.js?v=2.0.2"></script>
-  <script src="./js/pdfwitness-remediate.js?v=2.0.2"></script>
-  <script src="./js/pdfwitness-specimens.js?v=2.0.2"></script>
-  <script src="./js/pdfwitness-ui.js?v=2.0.2"></script>
+  <script src="./js/pdfwitness-i18n.js?v=2.0.3"></script>
+  <script src="./js/pdfwitness-i18n-extra.js?v=2.0.3"></script>
+  <script src="./js/pdfwitness-crypto-asn1.js?v=2.0.3"></script>
+  <script src="./js/pdfwitness-rules.js?v=2.0.3"></script>
+  <script src="./js/pdfwitness-engine.js?v=2.0.3"></script>
+  <script src="./js/pdfwitness-remediate.js?v=2.0.3"></script>
+  <script src="./js/pdfwitness-specimens.js?v=2.0.3"></script>
+  <script src="./js/pdfwitness-ui.js?v=2.0.3"></script>
 </body>
 </html>

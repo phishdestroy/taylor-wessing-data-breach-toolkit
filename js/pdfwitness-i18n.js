@@ -1442,6 +1442,11 @@
     "caseRebut3Body": "Widerlegt durch Art. 25 Abs. 2 eIDAS sowie Art. 5 Abs. 1 lit. f, 24 & 32 DSGVO: Assistenzen nutzen das von der Kanzlei-IT bereitgestellte Standard-Image; ihre Multi-Partner-Rolle im Hamburger IT-Recht beweist ein systemisches Kanzleirisiko, während die rechtliche Haftung zu 100 % bei Taylor Wessing, Valve und den qualifiziert signierenden Partnern liegt."
 });
 
+
+  Object.assign(DICT.en, {"pageTitle":"Taylor Wessing & Valve GDPR Leak Auditor — PDFWitness v2.0 Offline PDF, eIDAS & CVE Forensics","metaDescription":"100% offline PDF forensics & redaction auditor (Taylor Wessing / Valve GDPR Art. 15 benchmark): verify PKCS#7/eIDAS QES signatures, 29+ PDF CVEs (APSB21-65), SVG provenance & X-Ray fake redactions."});
+  Object.assign(DICT.ru, {"pageTitle":"Аудитор утечки Taylor Wessing и Valve (GDPR) — PDFWitness v2.0: офлайн криминалистика PDF, eIDAS и CVE","metaDescription":"100% офлайн DFIR-аудит любых PDF (кейс утечки Taylor Wessing / Valve по ст. 15 GDPR): рентген фейковых плашек Aspose, проверка подписей PKCS#7/eIDAS QES и 29+ CVE (APSB21-65, DocsCorp EOL)."});
+  Object.assign(DICT.de, {"pageTitle":"Taylor Wessing & Valve DSGVO-Datenleck-Prüfer — PDFWitness v2.0 Offline-PDF-, eIDAS- & CVE-Forensik","metaDescription":"100 % Offline-PDF-Forensik & Schwärzungsprüfer (Taylor Wessing Hamburg / Valve Art. 15 DSGVO Benchmark): Schein-Schwärzungen aufdecken, eIDAS-QES-Signaturen & 29+ PDF-CVEs (APSB21-65) prüfen."});
+
   const CANONICAL_BASE = 'https://phishdestroy.github.io/taylor-wessing-data-breach-toolkit/';
 
   function syncDocumentSeoMeta(code) {
