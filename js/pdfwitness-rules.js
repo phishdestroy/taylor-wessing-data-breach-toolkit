@@ -976,6 +976,7 @@
   }
 
   global.PDFWitnessRules = {
+    RULE_PRIMARY_SOURCES,
     evaluateLayerECves,
     evaluateLayerFOpsec,
     correlateBundle

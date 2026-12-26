@@ -2,6 +2,8 @@
 # Explicitly permits traditional search crawlers and AI search / citation / grounding agents.
 
 User-agent: *
+Content-Signal: ai-train=yes, search=yes, ai-input=yes
+Content-Usage: train-ai=y, search=y, ai-use=y
 Allow: /
 
 User-agent: Googlebot
