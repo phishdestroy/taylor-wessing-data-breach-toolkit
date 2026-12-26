@@ -2362,6 +2362,8 @@ button, input, select {
 
 .prov-title-group h2 {
   font-size: 15px;
+  min-width: 0;
+  overflow-wrap: anywhere;
 }
 
 .prov-badges {
@@ -2957,6 +2959,24 @@ a.advisory-source-pill:hover {
   font-size: 13.2px;
   line-height: 1.6;
   color: var(--ink-2);
+}
+
+@media (max-width: 640px) {
+  .prov-title-group,
+  .chrono-meta > * {
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  .prov-title-group .badge,
+  .chrono-days {
+    flex-shrink: 1;
+    min-width: 0;
+    max-width: 100%;
+    height: auto;
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {

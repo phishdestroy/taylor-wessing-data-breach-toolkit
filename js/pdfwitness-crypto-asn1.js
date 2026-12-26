@@ -9,7 +9,7 @@
  *   - eIDAS Qualified Signature (QES/QSeal) QCStatements & German beA/Rechtsanwalt admission OIDs
  *   - Claimed CMS signingTime & embedded RFC 3161 TSTInfo TSA timestamp
  *   - Offline cryptographic /ByteRange hash verification against CMS SignerInfo messageDigest
- *   - Post-signature unsigned trailing bytes & Shadow Attack (CVE-2021-44707) detection
+ *   - Post-signature unsigned trailing bytes & Shadow Attack (CVE-2020-9592) detection
  */
 (function (global) {
   'use strict';

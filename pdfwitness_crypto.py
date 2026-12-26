@@ -701,35 +701,35 @@ def evaluate_extended_cves_and_threats(
                 "operational_note": "Upgrade Apache FOP to >= 2.9.",
             })
         m = re.search(r"MuPDF\s+(\d+\.\d+(?:\.\d+)?)", val, re.I)
-        if m and v_tup(m.group(1), 2) < (1, 23):
+        if m and v_tup(m.group(1), 2) < (1, 19):
             add({
                 "rule_id": "MUPDF_OUTDATED", "classification": "DIRECT_NATIVE_CVE",
-                "component": "MuPDF (< 1.23)", "detected_version": m.group(0),
+                "component": "MuPDF (<= 1.18)", "detected_version": m.group(0),
                 "evidence_source": src, "severity": "HIGH", "cvss": 7.8,
-                "advisory": "MuPDF Out-of-Bounds / UAF Advisories",
-                "cves": ["CVE-2023-25614", "CVE-2021-3407"],
-                "summary": "Legacy MuPDF runtime affected by memory-safety flaws.",
+                "advisory": "MuPDF Double Free During Linearization",
+                "cves": ["CVE-2021-3407"],
+                "summary": "MuPDF <= 1.18 affected by a double free during linearization that may corrupt memory.",
                 "operational_note": "Update PyMuPDF/MuPDF to >= 1.24.",
             })
         m = re.search(r"PDF-XChange[^\d]{0,18}(\d+\.\d+)", val, re.I)
-        if m and v_tup(m.group(1), 2) < (9, 5):
+        if m and v_tup(m.group(1), 2) < (9, 6):
             add({
                 "rule_id": "PDFXCHANGE_VULN", "classification": "DIRECT_NATIVE_CVE",
-                "component": "PDF-XChange (< 9.5)", "detected_version": m.group(0),
-                "evidence_source": src, "severity": "HIGH", "cvss": 7.8,
-                "advisory": "PDF-XChange Editor OOB RCE",
-                "cves": ["CVE-2023-29460", "CVE-2023-42050"],
+                "component": "PDF-XChange (<= 9.5)", "detected_version": m.group(0),
+                "evidence_source": src, "severity": "MEDIUM", "cvss": 5.5,
+                "advisory": "PDF-XChange Editor EMF Parsing Use-After-Free",
+                "cves": ["CVE-2023-42050"],
                 "summary": "Unpatched desktop PDF-XChange Editor build.",
                 "operational_note": "Update PDF-XChange Editor to v10+.",
             })
         m = re.search(r"Nitro\s+(?:Pro|PDF)[^\d]{0,16}(\d+\.\d+)", val, re.I)
-        if m and v_tup(m.group(1), 2) < (13, 70):
+        if m and v_tup(m.group(1), 2) < (13, 34):
             add({
                 "rule_id": "NITRO_PDF_VULN", "classification": "DIRECT_NATIVE_CVE",
-                "component": "Nitro PDF Pro (< 13.70)", "detected_version": m.group(0),
+                "component": "Nitro PDF Pro (<= 13.33)", "detected_version": m.group(0),
                 "evidence_source": src, "severity": "HIGH", "cvss": 7.8,
-                "advisory": "Nitro PDF Pro Memory Corruption RCE",
-                "cves": ["CVE-2022-41763", "CVE-2023-25937"],
+                "advisory": "Nitro PDF Pro JavaScript Engine Memory Corruption RCE (Cisco Talos)",
+                "cves": ["CVE-2021-21796", "CVE-2021-21797", "CVE-2021-21798"],
                 "summary": "Unpatched Nitro PDF desktop suite.",
                 "operational_note": "Update Nitro PDF Pro.",
             })
@@ -810,7 +810,7 @@ def evaluate_extended_cves_and_threats(
                 "detected_version": f"{sg['digest_algorithm']} mismatch", "evidence_source": "/ByteRange vs CMS messageDigest",
                 "severity": "CRITICAL", "cvss": 9.1,
                 "advisory": "Cryptographic Tampering: Signed Bytes Altered Post-Signature",
-                "cves": ["CVE-2021-44707"],
+                "cves": [],
                 "summary": "Computed digest over /ByteRange does not match CMS SignerInfo messageDigest.",
                 "operational_note": "Signed PDF content was modified or corrupted.",
             })
@@ -821,7 +821,7 @@ def evaluate_extended_cves_and_threats(
                 "detected_version": f"+{sg['unsigned_trailing_bytes']} trailing bytes", "evidence_source": "/ByteRange Coverage Check",
                 "severity": "HIGH", "cvss": 7.5,
                 "advisory": "PDF Signature Shadow Attack / Post-Signature Edit",
-                "cves": ["CVE-2021-44707", "CVE-2020-9592"],
+                "cves": ["CVE-2020-9592", "CVE-2020-9596"],
                 "summary": f"{sg['unsigned_trailing_bytes']} unsigned bytes containing page/content objects appended after signing.",
                 "operational_note": "Carve signed revision via %%EOF time-travel.",
             })

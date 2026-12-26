@@ -14,7 +14,7 @@
   - Primary PhishDestroy Investigation: `https://phishdestroy.io/valve-profits-from-stolen-accounts`
 - **License**: MIT License.
 - **Privacy & Air-Gap Enforcement**: Browser runtime enforces `Content-Security-Policy: connect-src 'none'`; zero bytes leave local memory. All dependencies (`PDF.js v3.4.120`, `pdf-lib v1.17.1`, pure-JS ASN.1 DER/BER crypto parser) are vendored locally in `lib/` and `js/`.
-- **Automated Verification**: `python -W error test_pdfwitness.py` runs 12 synthetic end-to-end tests covering all 7 forensic layers, real PKCS#7/X.509/eIDAS QES signing, offline `/ByteRange` SHA-256 verification, Post-Signature Shadow Attacks (`CVE-2021-44707`), AES-256 owner-encrypted PDFs, `/JBIG2Decode`, `/JS`+`/OpenAction`, multi-XMP `/Root /Metadata` resolution, automatic SDK/CVE unpatched-day calculations, and `--true-redact` 0-leak self-verification.
+- **Automated Verification**: `python -W error test_pdfwitness.py` runs 12 synthetic end-to-end tests covering all 7 forensic layers, real PKCS#7/X.509/eIDAS QES signing, offline `/ByteRange` SHA-256 verification, Post-Signature Shadow Attacks (`CVE-2020-9592`), AES-256 owner-encrypted PDFs, `/JBIG2Decode`, `/JS`+`/OpenAction`, multi-XMP `/Root /Metadata` resolution, automatic SDK/CVE unpatched-day calculations, and `--true-redact` 0-leak self-verification.
 - **International Localization**: Offline web workbench ships with **15 built-in languages** (`EN, RU, DE, UK, PL, CS, FR, ES, IT, NL, PT, SV, TR, ZH, JA`) at 100% key parity (`?lang=` + browser auto-detection).
 
 ---
@@ -33,7 +33,7 @@ Modules: `js/pdfwitness-crypto-asn1.js` (browser/Node) and `pdfwitness_crypto.py
    - Extracts claimed CMS `signingTime` (`1.2.840.113549.1.9.5`) and embedded **RFC 3161 TSA `TSTInfo`** (`1.2.840.113549.1.9.16.2.14`).
 4. **Offline Cryptographic `/ByteRange` Verification**: Computes `SHA-256`, `SHA-384`, `SHA-512`, or `SHA-1` over the signed `/ByteRange` byte slices and compares byte-for-byte with CMS `SignerInfo.messageDigest` (`1.2.840.113549.1.9.4`):
    - `DIGEST_MATCH_FULL_FILE`: Signed slice verified and covers 100% of file bytes.
-   - `DIGEST_MATCH_WITH_TRAILING_BYTES`: Classifies trailing bytes as `SUBSEQUENT_SIGNATURE_OR_TIMESTAMP`, `LTV_DSS_VALIDATION_UPDATE`, or `SUSPICIOUS_POST_SIGNATURE_MODIFICATION` (flags **CVE-2021-44707 / CVE-2020-9592 Shadow Attack**).
+   - `DIGEST_MATCH_WITH_TRAILING_BYTES`: Classifies trailing bytes as `SUBSEQUENT_SIGNATURE_OR_TIMESTAMP`, `LTV_DSS_VALIDATION_UPDATE`, or `SUSPICIOUS_POST_SIGNATURE_MODIFICATION` (flags **CVE-2020-9592 / CVE-2020-9596 Shadow Attack**).
    - `DIGEST_MISMATCH_TAMPERED`: Bytes inside `/ByteRange` were altered post-signature (**CRITICAL**).
 5. **Visual Signatory Fallback**: When a PDF contains formal signatory lines or electronic stamp text (`Dr. ...`, `Rechtsanwalt`, `Qualifiziert elektronisch signiert`, `Digitally signed by`, `DocuSign Envelope ID`) but zero `/Type /Sig` dictionaries, PDFWitness explicitly alerts the analyst that the cryptographic PKCS#7 container is missing, unsigned, or stripped during print-to-PDF flattening.
 
@@ -46,7 +46,7 @@ PDFWitness strictly separates **Direct Native CVEs**, **Structural PDF Threats**
 | Engine / Primitive | Trigger Condition | Class | Severity / CVSS | Primary CVEs / Advisories |
 | :--- | :--- | :--- | :--- | :--- |
 | **Adobe XMP Toolkit SDK** | `x:xmptk <= 2020/12/31` or `Adobe XMP Core <= 6.0` | `DIRECT_NATIVE_CVE` | `CRITICAL` (7.8) | **APSB21-65**: `CVE-2021-36050`, `CVE-2021-36051`, `CVE-2021-36052`, `CVE-2021-36055`, `CVE-2021-36045` |
-| **Adobe XMP Toolkit SDK** | `2021–2022` build | `DIRECT_NATIVE_CVE` | `MEDIUM` (5.5) | `CVE-2021-40716`, `CVE-2021-42733` |
+| **Adobe XMP Toolkit SDK** | `2021–2022` build | `DIRECT_NATIVE_CVE` | `MEDIUM` (5.5) | `CVE-2021-40716` |
 | **Artifex Ghostscript** | `< 10.03.1` | `DIRECT_NATIVE_CVE` | `CRITICAL` (9.8) | `CVE-2024-29510`, `CVE-2023-36664`, `CVE-2023-43115` |
 | **Chromium Skia / PDFium** | `Skia/PDF < m117` | `DIRECT_NATIVE_CVE` | `CRITICAL` (8.8) | `CVE-2023-4863`, `CVE-2023-2136`, `CVE-2023-6345` |
 | **ReportLab** | `< 3.6.13` | `DIRECT_NATIVE_CVE` | `CRITICAL` (9.8) | `CVE-2023-33733` |
@@ -59,14 +59,14 @@ PDFWitness strictly separates **Direct Native CVEs**, **Structural PDF Threats**
 | **DocsCorp PDF / pdfDocs** | Pre-2021 retired Litera brand | `EOL_TRANSITIVE_SCA` | `HIGH / MEDIUM` | Retired desktop suite + metadata sanitization policy failure check |
 | **iText / iTextSharp** | `< 5.5.13.3` or `7.x < 7.1.18` | `DIRECT_NATIVE_CVE` | `HIGH` (7.5) | `CVE-2017-9096`, `CVE-2021-43113`, `CVE-2022-24196`, `CVE-2022-24197` |
 | **Apache PDFBox** | `< 2.0.24` | `DIRECT_NATIVE_CVE` | `HIGH` (7.5) | `CVE-2021-27807`, `CVE-2021-31811`, `CVE-2021-31812` |
-| **TCPDF / mPDF / WeasyPrint** | `< 6.7.5` / `< 8.1.0` / `< 61.2` | `DIRECT_NATIVE_CVE` | `HIGH` (7.5) | `CVE-2024-56519`, `CVE-2022-31263`, `CVE-2024-28184` |
+| **TCPDF / mPDF / WeasyPrint** | `< 6.7.5` / `<= 7.1.7` / `< 61.2` | `DIRECT_NATIVE_CVE` | `HIGH` (7.5) | `CVE-2024-56519`, `CVE-2019-1000005`, `CVE-2024-28184` |
 | **LibreOffice / Foxit / Poppler** | `< 7.6.5` / `< 12.1` / `< 24.02` | `DIRECT_NATIVE_CVE` | `HIGH / MEDIUM` | `CVE-2024-3044`, `CVE-2023-2255`, `CVE-2023-27363`, `CVE-2023-34872` |
 | **Legacy Microsoft Word** | `2007`–`2016` | `EOL_TRANSITIVE_SCA` | `HIGH / MEDIUM` | EOL desktop authoring host (`CVE-2023-21716`, `CVE-2021-40444`) |
 | **`/JBIG2Decode` Streams** | Present in image stream | `STRUCTURAL_PDF_THREAT` | `HIGH` (9.8 class) | `CVE-2021-30860` (FORCEDENTRY zero-click class) |
 | **`/Launch` / `/JS` + `/OpenAction`** | Active executable triggers | `STRUCTURAL_PDF_THREAT` | `CRITICAL` (8.8) | `CVE-2010-1240`, `CVE-2023-21608`, `CVE-2024-20731` |
 | **`/XFA` / `/RichMedia` / `/U3D`** | Legacy active form/3D streams | `STRUCTURAL_PDF_THREAT` | `MEDIUM / HIGH` | `CVE-2017-9096`, `CVE-2023-26369` |
 | **SMB UNC `\\server\share` / `/GoToR`** | External network / NTLM trigger | `STRUCTURAL_PDF_THREAT` | `HIGH` (7.5) | `CVE-2018-4993` (Net-NTLMv2 credential leak) |
-| **Post-Signature Shadow / Tamper** | ByteRange mismatch or page append | `CRYPTO_SIGNATURE_RISK` | `HIGH / CRITICAL` | `CVE-2021-44707`, `CVE-2020-9592` |
+| **Post-Signature Shadow / Tamper** | ByteRange mismatch or page append | `CRYPTO_SIGNATURE_RISK` | `HIGH / CRITICAL` | `CVE-2020-9592`, `CVE-2020-9596` |
 
 ---
 

@@ -46,14 +46,14 @@
     REPORTLAB_RCE: { url: 'https://nvd.nist.gov/vuln/detail/CVE-2023-33733', label: 'NVD CVE-2023-33733 (ReportLab RCE)' },
     DOMPDF_RCE: { url: 'https://github.com/dompdf/dompdf/security/advisories/GHSA-ch33-vf7f-66q9', label: 'Dompdf GHSA-ch33-vf7f-66q9' },
     TCPDF_VULN: { url: 'https://nvd.nist.gov/vuln/detail/CVE-2024-56519', label: 'NVD CVE-2024-56519 (TCPDF)' },
-    MPDF_VULN: { url: 'https://nvd.nist.gov/vuln/detail/CVE-2022-31263', label: 'NVD CVE-2022-31263 (mPDF)' },
+    MPDF_VULN: { url: 'https://nvd.nist.gov/vuln/detail/CVE-2019-1000005', label: 'NVD CVE-2019-1000005 (mPDF)' },
     WEASYPRINT_SSRF: { url: 'https://github.com/Kozea/WeasyPrint/security/advisories/GHSA-j263-46g4-3v33', label: 'WeasyPrint Security Advisory' },
     LIBREOFFICE_OUTDATED: { url: 'https://www.libreoffice.org/about-us/security/advisories/', label: 'LibreOffice Security Advisories' },
     MS_WORD_LEGACY_EOL: { url: 'https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-21716', label: 'Microsoft MSRC CVE-2023-21716' },
     FOXIT_VULN: { url: 'https://www.foxit.com/support/security-bulletins.html', label: 'Foxit Security Bulletins' },
     POPPLER_VULN: { url: 'https://nvd.nist.gov/vuln/detail/CVE-2023-34872', label: 'NVD CVE-2023-34872 (Poppler)' },
     APACHE_FOP_XXE: { url: 'https://xmlgraphics.apache.org/security.html', label: 'Apache XML Graphics Security' },
-    MUPDF_OUTDATED: { url: 'https://nvd.nist.gov/vuln/detail/CVE-2023-25614', label: 'NVD CVE-2023-25614 (MuPDF)' },
+    MUPDF_OUTDATED: { url: 'https://nvd.nist.gov/vuln/detail/CVE-2021-3407', label: 'NVD CVE-2021-3407 (MuPDF)' },
     PDFXCHANGE_VULN: { url: 'https://www.pdf-xchange.com/security-bulletins', label: 'PDF-XChange Security Bulletins' },
     NITRO_PDF_VULN: { url: 'https://www.gonitro.com/product-details/security-updates', label: 'Nitro PDF Security Updates' },
     DOCSCORP_EOL_POLICY: { url: 'https://www.litera.com/news-and-insights/press-releases/litera-acquires-docscorp', label: 'Litera Acquisition of DocsCorp (2021-03-31)' },
@@ -68,7 +68,7 @@
   function resolveRulePrimarySource(ruleId, cves) {
     if (RULE_PRIMARY_SOURCES[ruleId]) return RULE_PRIMARY_SOURCES[ruleId];
     if (/^SIG_TAMPERED_|^SIG_SHADOW_APPEND_/.test(ruleId)) {
-      return { url: 'https://pdf-insecurity.org/signature-shadow/shadow-attacks.html', label: 'PDF Insecurity: Shadow Attacks (CVE-2021-44707)' };
+      return { url: 'https://pdf-insecurity.org/signature-shadow/shadow-attacks.html', label: 'PDF Insecurity: Shadow Attacks (CVE-2020-9592 / CVE-2020-9596)' };
     }
     if (/^SIG_WEAK_HASH_/.test(ruleId)) {
       return { url: 'https://www.bsi.bund.de/EN/Themen/Unternehmen-und-Organisationen/Standards-und-Zertifizierung/Technische-Richtlinien/TR-nach-Thema-sortiert/tr02102/tr02102_node.html', label: 'BSI TR-02102-1 Cryptographic Guideline' };
@@ -199,7 +199,7 @@
             severity: 'MEDIUM',
             cvss: '5.5',
             advisory: 'Adobe XMP SDK Out-of-Bounds Read Advisories',
-            cves: ['CVE-2021-40716', 'CVE-2021-42733'],
+            cves: ['CVE-2021-40716'],
             summary: 'Pre-2023 Adobe XMP Toolkit SDK build susceptible to out-of-bounds memory disclosure / DoS on malformed XMP packets.',
             operationalNote: scopeNote
           });
@@ -472,13 +472,13 @@
           operationalNote: 'Update TCPDF to >= 6.7.5.'
         });
       }
-      if ((m = val.match(/mPDF\s+(\d+\.\d+(?:\.\d+)?)/i)) && cmpTuple(parseVerTuple(m[1], 3), [8, 1, 0]) < 0) {
+      if ((m = val.match(/mPDF\s+(\d+\.\d+(?:\.\d+)?)/i)) && cmpTuple(parseVerTuple(m[1], 3), [7, 1, 7]) <= 0) {
         pushRule({
           ruleId: 'MPDF_VULN', classification: 'DIRECT_NATIVE_CVE', scope,
-          component: 'mPDF (< 8.1.0)', detectedVersion: m[0], evidenceSource: srcLabel,
-          severity: 'HIGH', cvss: '7.5', advisory: 'mPDF Arbitrary File Read / Deserialization',
-          cves: ['CVE-2022-31263'],
-          summary: 'PHP mPDF < 8.1.0 vulnerable to phar/file inclusion when rendering untrusted templates.',
+          component: 'mPDF (<= 7.1.7)', detectedVersion: m[0], evidenceSource: srcLabel,
+          severity: 'HIGH', cvss: '8.8', advisory: 'mPDF Phar Deserialization in getImage()',
+          cves: ['CVE-2019-1000005'],
+          summary: 'PHP mPDF <= 7.1.7 deserializes untrusted phar:// data in ImageProcessor::getImage() when rendering untrusted HTML.',
           operationalNote: 'Upgrade mPDF to >= 8.2.'
         });
       }
@@ -543,32 +543,32 @@
           operationalNote: 'Upgrade Apache FOP to >= 2.9 and disable external DTDs.'
         });
       }
-      if ((m = val.match(/MuPDF\s+(\d+\.\d+(?:\.\d+)?)/i)) && cmpTuple(parseVerTuple(m[1], 2), [1, 23]) < 0) {
+      if ((m = val.match(/MuPDF\s+(\d+\.\d+(?:\.\d+)?)/i)) && cmpTuple(parseVerTuple(m[1], 2), [1, 18]) <= 0) {
         pushRule({
           ruleId: 'MUPDF_OUTDATED', classification: 'DIRECT_NATIVE_CVE', scope,
-          component: 'MuPDF (< 1.23)', detectedVersion: m[0], evidenceSource: srcLabel,
-          severity: 'HIGH', cvss: '7.8', advisory: 'MuPDF Out-of-Bounds / Use-After-Free Advisories',
-          cves: ['CVE-2023-25614', 'CVE-2021-3407'],
-          summary: 'Legacy MuPDF / Fitz PDF generator affected by memory-safety vulnerabilities.',
+          component: 'MuPDF (<= 1.18)', detectedVersion: m[0], evidenceSource: srcLabel,
+          severity: 'HIGH', cvss: '7.8', advisory: 'MuPDF Double Free During Linearization',
+          cves: ['CVE-2021-3407'],
+          summary: 'MuPDF <= 1.18 affected by a double free during linearization that may corrupt memory.',
           operationalNote: 'Update PyMuPDF / MuPDF runtime to >= 1.24.'
         });
       }
-      if ((m = val.match(/PDF-XChange[^\d]{0,18}(\d+\.\d+)/i)) && cmpTuple(parseVerTuple(m[1], 2), [9, 5]) < 0) {
+      if ((m = val.match(/PDF-XChange[^\d]{0,18}(\d+\.\d+)/i)) && cmpTuple(parseVerTuple(m[1], 2), [9, 5]) <= 0) {
         pushRule({
           ruleId: 'PDFXCHANGE_VULN', classification: 'DIRECT_NATIVE_CVE', scope,
-          component: 'PDF-XChange (< 9.5)', detectedVersion: m[0], evidenceSource: srcLabel,
-          severity: 'HIGH', cvss: '7.8', advisory: 'PDF-XChange Editor Out-of-Bounds Read/Write RCE',
-          cves: ['CVE-2023-29460', 'CVE-2023-42050'],
-          summary: 'Unpatched desktop PDF-XChange build susceptible to crafted PDF memory corruption.',
+          component: 'PDF-XChange (<= 9.5)', detectedVersion: m[0], evidenceSource: srcLabel,
+          severity: 'MEDIUM', cvss: '5.5', advisory: 'PDF-XChange Editor EMF Parsing Use-After-Free',
+          cves: ['CVE-2023-42050'],
+          summary: 'Unpatched desktop PDF-XChange build affected by a use-after-free information disclosure in EMF parsing.',
           operationalNote: 'Update desktop PDF-XChange Editor to current v10+ release.'
         });
       }
-      if ((m = val.match(/Nitro\s+(?:Pro|PDF)[^\d]{0,16}(\d+\.\d+)/i)) && cmpTuple(parseVerTuple(m[1], 2), [13, 70]) < 0) {
+      if ((m = val.match(/Nitro\s+(?:Pro|PDF)[^\d]{0,16}(\d+\.\d+)/i)) && cmpTuple(parseVerTuple(m[1], 2), [13, 33]) <= 0) {
         pushRule({
           ruleId: 'NITRO_PDF_VULN', classification: 'DIRECT_NATIVE_CVE', scope,
-          component: 'Nitro PDF Pro (< 13.70)', detectedVersion: m[0], evidenceSource: srcLabel,
-          severity: 'HIGH', cvss: '7.8', advisory: 'Nitro PDF Pro Stack/Heap Memory Corruption RCE',
-          cves: ['CVE-2022-41763', 'CVE-2023-25937'],
+          component: 'Nitro PDF Pro (<= 13.33)', detectedVersion: m[0], evidenceSource: srcLabel,
+          severity: 'HIGH', cvss: '7.8', advisory: 'Nitro PDF Pro JavaScript Engine Memory Corruption RCE (Cisco Talos)',
+          cves: ['CVE-2021-21796', 'CVE-2021-21797', 'CVE-2021-21798'],
           summary: 'Unpatched Nitro PDF desktop suite affected by remote code execution flaws.',
           operationalNote: 'Update Nitro PDF Pro to latest supported build.'
         });
@@ -683,7 +683,7 @@
           detectedVersion: `${sg.digestAlgorithm} mismatch`, evidenceSource: '/ByteRange vs CMS messageDigest',
           severity: 'CRITICAL', cvss: '9.1',
           advisory: 'Cryptographic Tampering: Signed Bytes Altered Post-Signature',
-          cves: ['CVE-2021-44707'],
+          cves: [],
           summary: `Computed ${sg.digestAlgorithm} over /ByteRange [${(sg.byteRange || []).join(' ')}] does NOT match the CMS SignerInfo messageDigest attribute.`,
           operationalNote: 'The signed PDF byte range has been modified or corrupted after signature creation.'
         });
@@ -694,7 +694,7 @@
           detectedVersion: `+${sg.unsignedTrailingBytes} trailing bytes`, evidenceSource: '/ByteRange Coverage Check',
           severity: 'HIGH', cvss: '7.5',
           advisory: 'PDF Signature Shadow Attack / Post-Signature Incremental Edit',
-          cves: ['CVE-2021-44707', 'CVE-2020-9592'],
+          cves: ['CVE-2020-9592', 'CVE-2020-9596'],
           summary: `${sg.unsignedTrailingBytes.toLocaleString()} unsigned bytes containing page/content/annotation objects were appended after Signature #${sg.index}.`,
           operationalNote: 'Carve the signed revision via %%EOF Time-Travel to compare the document before vs. after signing.'
         });

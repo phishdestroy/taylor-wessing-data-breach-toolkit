@@ -36,7 +36,7 @@ except ImportError:  # pragma: no cover
 
 import pdfwitness_crypto
 
-VERSION = "2.0.0"
+VERSION = "2.0.1"
 
 # Exit codes for CI / automated gating
 EXIT_OK = 0
@@ -1115,7 +1115,7 @@ def analyze_layer_e_cve_and_sdk(layer_b: Dict[str, Any]) -> List[Dict[str, Any]]
             f["advisory_url"], f["advisory_label"] = _primary_sources[rid]
         elif rid.startswith(("SIG_TAMPERED_", "SIG_SHADOW_APPEND_")):
             f["advisory_url"] = "https://pdf-insecurity.org/signature-shadow/shadow-attacks.html"
-            f["advisory_label"] = "PDF Insecurity: Shadow Attacks (CVE-2021-44707)"
+            f["advisory_label"] = "PDF Insecurity: Shadow Attacks (CVE-2020-9592)"
         elif cves_list:
             f["advisory_url"] = f"https://nvd.nist.gov/vuln/detail/{cves_list[0]}"
             f["advisory_label"] = f"NIST NVD {cves_list[0]}"

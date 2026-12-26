@@ -93,7 +93,7 @@
     <text x="184" y="156" fill="#dfbd86" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, 'SFMono-Regular', monospace" font-size="10" font-weight="700" text-anchor="middle">p = 1 / 65,536 (0.0015%)</text>
 
     <rect x="32" y="168" width="304" height="34" rx="5" fill="#0c2420" stroke="#10b981"/>
-    <text x="44" y="189" fill="#6ee7b7" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, 'SFMono-Regular', monospace" font-size="10.2" font-weight="700">PKCS#7 / eIDAS QES · SHA-256 · CVE-2021-44707</text>
+    <text x="44" y="189" fill="#6ee7b7" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, 'SFMono-Regular', monospace" font-size="10.2" font-weight="700">PKCS#7 / eIDAS QES · SHA-256 · CVE-2020-9592</text>
 
     <text x="20" y="244" fill="#b8cbe0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.5">Verifies X.509v3 chains, German beA / ISIS-MTT</text>
     <text x="20" y="263" fill="#b8cbe0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.5">roles, /ByteRange digests &amp; Shadow Attacks.</text>

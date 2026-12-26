@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="https://phishdestroy.github.io/taylor-wessing-data-breach-toolkit/"><img src="assets/readme-presentation/btn-open-auditor.svg" width="236" height="58" alt="OPEN LIVE AUDITOR: Run offline in your browser" /></a>
-  <a href="https://github.com/phishdestroy/taylor-wessing-data-breach-toolkit/releases/latest/download/pdf-redaction-auditor.zip"><img src="assets/readme-presentation/btn-download-zip.svg" width="236" height="58" alt="DOWNLOAD v2.0.0: Verified offline ZIP + CLI" /></a>
+  <a href="https://github.com/phishdestroy/taylor-wessing-data-breach-toolkit/releases/latest/download/pdf-redaction-auditor.zip"><img src="assets/readme-presentation/btn-download-zip.svg" width="236" height="58" alt="DOWNLOAD v2.0.1: Verified offline ZIP + CLI" /></a>
   <a href="https://phishdestroy.io/valve-profits-from-stolen-accounts"><img src="assets/readme-presentation/btn-read-dossier.svg" width="236" height="58" alt="READ CASE STUDY: Taylor Wessing &amp; Valve leak" /></a>
 </p>
 
@@ -18,11 +18,11 @@
   <a href="https://phishdestroy.github.io/taylor-wessing-data-breach-toolkit/">Live browser workbench</a> ·
   <a href="#the-benchmark-case-taylor-wessing--valve">3-exhibit forensic chain</a> ·
   <a href="#quick-start">Python CLI</a> ·
-  <a href="https://github.com/phishdestroy/taylor-wessing-data-breach-toolkit/releases/tag/v2.0.0">Release notes (v2.0.0)</a>
+  <a href="https://github.com/phishdestroy/taylor-wessing-data-breach-toolkit/releases/tag/v2.0.1">Release notes (v2.0.1)</a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/phishdestroy/taylor-wessing-data-breach-toolkit/releases/tag/v2.0.0"><img src="assets/readme-presentation/meta-version.svg" width="132" height="30" alt="PDFWitness v2.0.0" /></a>
+  <a href="https://github.com/phishdestroy/taylor-wessing-data-breach-toolkit/releases/tag/v2.0.1"><img src="assets/readme-presentation/meta-version.svg" width="132" height="30" alt="PDFWitness v2.0.1" /></a>
   <a href="SECURITY.md"><img src="assets/readme-presentation/meta-offline.svg" width="196" height="30" alt="100% Offline · CSP Locked" /></a>
   <a href="#what-pdfwitness-exposes"><img src="assets/readme-presentation/meta-cves.svg" width="184" height="30" alt="29+ CVE &amp; eIDAS Rules" /></a>
   <a href="https://phishdestroy.github.io/taylor-wessing-data-breach-toolkit/"><img src="assets/readme-presentation/meta-languages.svg" width="168" height="30" alt="15 UI Languages" /></a>
@@ -51,7 +51,7 @@
 | :--- | :--- |
 | **60fps Spacebar X-Ray Peel** | Strips opaque vector rectangles (`re f/B`) and nested `/FRM*` / `/__aspose` forms on a live dual canvas, revealing copyable text, `CropBox` margin leaks, `3 Tr` invisible ink, and `< 1.0 pt` cursor slips. |
 | **29+ PDF Engine & Structural CVEs** | Resolves `/Root /Metadata` XMP separately from embedded logos, computes exact elapsed SDK age (`Compile Date - Build/Patch Date`), and links straight to **NIST NVD**, **MITRE**, and vendor advisories. |
-| **ASN.1 PKCS#7 / eIDAS QES Verifier** | Parses X.509v3 signer chains, German `beA` / `ISIS-MTT Rechtsanwalt` roles, `QcSSCD` flags, offline `/ByteRange` SHA-256 digests, **Shadow Attacks (`CVE-2021-44707`)**, and stripped `/Sig` claims. |
+| **ASN.1 PKCS#7 / eIDAS QES Verifier** | Parses X.509v3 signer chains, German `beA` / `ISIS-MTT Rechtsanwalt` roles, `QcSSCD` flags, offline `/ByteRange` SHA-256 digests, **Shadow Attacks (`CVE-2020-9592`)**, and stripped `/Sig` claims. |
 | **Provenance DAG & UUID Linker** | Reconstructs `AUTHORING -> PDF_ENGINE -> OVERLAYS -> %%EOF -> SIGNATURE` as an exportable `.svg` graph and correlates multi-file bundles (`uuid:b7a7...`, `p = 1 / 65,536`). |
 | **Verified 200-DPI Destructive Burn** | Separates forensic inspection (`--unmask`) from safe public distribution (`--true-redact`): rasterizes masked pages at 200 DPI, scrubs `/Info` + `XMP` + `%%EOF`, and self-audits for `0` remaining leaked chars. |
 
@@ -88,7 +88,7 @@ python decensor.py -i compromised.pdf -e verified_leaks.txt
 # Fail CI pipelines on leaks, CVEs, or OPSEC metadata (exit 0 = clean, 2 = violation)
 python pdfwitness.py ./outbound_filings/ --fail-on any
 
-# Run the 12-test automated suite (zero warnings)
+# Run the 12-test automated suite (zero warnings; needs: pip install cryptography)
 python -W error test_pdfwitness.py
 ```
 

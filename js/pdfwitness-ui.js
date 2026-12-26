@@ -305,7 +305,7 @@
           <div class="file-tab-sub">${escapeHtml(
             rep.summary.fakeLeakingMasks > 0
               ? t('fileTabSub', { pages: rep.summary.pageCount, leaks: rep.summary.fakeLeakingMasks, hash: rep.summary.sha256.slice(0, 8) })
-              : `${t('pageLabel')} ${rep.summary.pageCount} · ${rep.summary.primarySigner ? '✍ ' + rep.summary.primarySigner.slice(0, 20) : (rep.summary.cveAndEolCount ? t('provBadgeCve', { count: rep.summary.cveAndEolCount }) : t('fileTabSub', { pages: rep.summary.pageCount, leaks: 0, hash: rep.summary.sha256.slice(0, 8) }))} · ${rep.summary.sha256.slice(0, 8)}…`
+              : `${t('pageLabel')} ${rep.summary.pageCount} · ${rep.summary.primarySigner ? '✍ ' + truncText(rep.summary.primarySigner, 32) : (rep.summary.cveAndEolCount ? t('provBadgeCve', { count: rep.summary.cveAndEolCount }) : t('fileTabSub', { pages: rep.summary.pageCount, leaks: 0, hash: rep.summary.sha256.slice(0, 8) }))} · ${rep.summary.sha256.slice(0, 8)}…`
           )}</div>
         </span>
       </button>`;

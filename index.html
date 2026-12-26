@@ -17,7 +17,7 @@
   <title>Taylor Wessing &amp; Valve GDPR Leak Auditor — PDFWitness v2.0 Offline PDF, eIDAS &amp; CVE Forensics</title>
   <meta name="description" id="metaDescription" content="100% offline PDF forensics &amp; redaction auditor (Taylor Wessing / Valve GDPR Art. 15 benchmark): verify PKCS#7/eIDAS QES signatures, 29+ PDF CVEs (APSB21-65), SVG provenance &amp; X-Ray fake redactions.">
   <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
-  <meta name="keywords" content="PDF forensics, PDF redaction auditor, fake PDF redaction, PKCS#7 eIDAS signature verifier, ByteRange Shadow Attack CVE-2021-44707, Adobe XMP APSB21-65 CVE-2021-36050, Aspose.PDF 20.8, DocsCorp PDF metadata leak, GDPR Art 15 data breach, Taylor Wessing PDF redaction, Dr Tobias Schelinski, Dr Patrick Vincent Zurheide, Valve GDPR leak, PDF provenance graph, offline PDF CVE scanner">
+  <meta name="keywords" content="PDF forensics, PDF redaction auditor, fake PDF redaction, PKCS#7 eIDAS signature verifier, ByteRange Shadow Attack CVE-2020-9592, Adobe XMP APSB21-65 CVE-2021-36050, Aspose.PDF 20.8, DocsCorp PDF metadata leak, GDPR Art 15 data breach, Taylor Wessing PDF redaction, Dr Tobias Schelinski, Dr Patrick Vincent Zurheide, Valve GDPR leak, PDF provenance graph, offline PDF CVE scanner">
   <meta name="author" content="PhishDestroy Open-Source DFIR Project">
   <link rel="canonical" id="canonicalLink" href="https://phishdestroy.github.io/taylor-wessing-data-breach-toolkit/">
   <link rel="alternate" hreflang="x-default" href="https://phishdestroy.github.io/taylor-wessing-data-breach-toolkit/">
@@ -123,7 +123,7 @@
         "@type": ["SoftwareApplication", "SoftwareSourceCode"],
         "@id": "https://phishdestroy.github.io/taylor-wessing-data-breach-toolkit/#software",
         "name": "PDFWitness",
-        "softwareVersion": "2.0.0",
+        "softwareVersion": "2.0.1",
         "applicationCategory": "SecurityApplication",
         "operatingSystem": "Web Browser (Offline CSP connect-src 'none'), Windows, macOS, Linux (Python 3.9+)",
         "url": "https://phishdestroy.github.io/taylor-wessing-data-breach-toolkit/",
@@ -143,7 +143,7 @@
         "description": "100% offline universal PDF artifact, ASN.1 DER PKCS#7/eIDAS digital signature, interactive SVG provenance lifecycle graph, 29+ engine & structural CVE scanner, and redaction forensics workbench and Python CLI.",
         "featureList": [
           "Pure ASN.1 DER/BER PKCS#7, CMS, X.509v3, eIDAS QES/QSCD, ISIS-MTT-Admission & RFC 3161 TSA parser",
-          "Offline cryptographic /ByteRange SHA-256/384/512 verification and Post-Signature Shadow Attack (CVE-2021-44707) detection",
+          "Offline cryptographic /ByteRange SHA-256/384/512 verification and Post-Signature Shadow Attack (CVE-2020-9592) detection",
           "Interactive SVG Artifact & Provenance Lifecycle Graph with clickable stage inspection and SVG export",
           "Multi-XMP /Root /Metadata resolution separating Document Root, Historical Revision, and Embedded Asset XMP streams",
           "29+ PDF engine & structural CVE scanner with automatic SDK-age & unpatched-days calculation (Adobe XMP APSB21-65 CVE-2021-36050..36055, Ghostscript CVE-2024-29510, Chromium Skia CVE-2023-4863, Aspose.PDF, DocsCorp PDF, JBIG2Decode CVE-2021-30860, /JS + /OpenAction, SMB UNC CVE-2018-4993)",
@@ -161,11 +161,11 @@
         "publisher": { "@id": "https://phishdestroy.io/#organization" },
         "image": "https://phishdestroy.github.io/taylor-wessing-data-breach-toolkit/assets/og-card.png",
         "description": "Verifiable binary forensic benchmark of a 3-file European GDPR Art. 15 disclosure by Taylor Wessing (Hamburg) for Valve Corporation (VAL24.D1000). Proves that an 8.9-year-old Adobe XMP Core 5.6-c015 binary (3,246 days old; 1,506 days unpatched past APSB21-65 / CVE-2021-36050..36055) and 1,645-day-retired DocsCorp PDF ran directly on a shared Hamburg Tech, Data & Law Partner Assistant workstation (<dc:creator>A.Kusch</dc:creator>, Andrea Kusch — serving Hamburg IT-law partners years before signatory Dr. Patrick Vincent Zurheide became Salary Partner on 2025-01-01), exposing a multi-partner practice-wide outbound blast radius across BOTH the 830-page Aspose.PDF 20.8 annex (1,054,182 leaked chars in 36s) AND the signed cover letter (2s export, +577s later, shared 16-bit uuid:b7a7, p=0.0015%).",
-        "keywords": "APSB21-65, CVE-2021-36050, CVE-2021-44707, Aspose.PDF 20.8, DocsCorp PDF, Litera 2021, A.Kusch, Partner Assistant workstation blast radius, GDPR Art 15, GDPR Art 32, eIDAS Art 25(2), Taylor Wessing Hamburg, Valve Corporation, Dr. Tobias Schelinski, Dr. Patrick Vincent Zurheide, Certified Scrum Master, DB 2025 786, PDF redaction leak",
+        "keywords": "APSB21-65, CVE-2021-36050, CVE-2020-9592, Aspose.PDF 20.8, DocsCorp PDF, Litera 2021, A.Kusch, Partner Assistant workstation blast radius, GDPR Art 15, GDPR Art 32, eIDAS Art 25(2), Taylor Wessing Hamburg, Valve Corporation, Dr. Tobias Schelinski, Dr. Patrick Vincent Zurheide, Certified Scrum Master, DB 2025 786, PDF redaction leak",
         "inLanguage": ["en", "ru", "de", "uk", "fr", "es", "pl", "it", "nl", "pt", "cs", "sv", "tr", "zh", "ja"],
         "about": [
           { "@type": "Thing", "name": "CVE-2021-36050 (Adobe XMP Toolkit SDK APSB21-65)", "sameAs": "https://nvd.nist.gov/vuln/detail/CVE-2021-36050" },
-          { "@type": "Thing", "name": "CVE-2021-44707 (PDF Signature Shadow Attack)", "sameAs": "https://nvd.nist.gov/vuln/detail/CVE-2021-44707" },
+          { "@type": "Thing", "name": "CVE-2020-9592 (PDF Signature Shadow Attack)", "sameAs": "https://nvd.nist.gov/vuln/detail/CVE-2020-9592" },
           { "@type": "Thing", "name": "General Data Protection Regulation (GDPR) Article 15 & Article 32", "sameAs": "https://eur-lex.europa.eu/eli/reg/2016/679/oj" },
           { "@type": "Thing", "name": "eIDAS Regulation (EU) No 910/2014 Article 25(2)", "sameAs": "https://eur-lex.europa.eu/eli/reg/2014/910/oj" },
           { "@type": "Organization", "name": "Taylor Wessing", "url": "https://www.taylorwessing.com/" },
@@ -178,7 +178,7 @@
         "citation": [
           "https://helpx.adobe.com/security/products/xmp/apsb21-65.html",
           "https://nvd.nist.gov/vuln/detail/CVE-2021-36050",
-          "https://nvd.nist.gov/vuln/detail/CVE-2021-44707",
+          "https://nvd.nist.gov/vuln/detail/CVE-2020-9592",
           "https://www.litera.com/news-and-insights/press-releases/litera-acquires-docscorp",
           "https://releases.aspose.com/pdf/net/release-notes/2020/aspose-pdf-for-net-20-8-release-notes/",
           "https://d-nb.info/1205328246",
@@ -212,7 +212,7 @@
             "name": "How does PDFWitness verify PKCS#7, PAdES, and eIDAS digital signatures completely offline?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "PDFWitness parses ASN.1 DER and BER CMS SignedData structures locally (supporting both <hex> and literal (...) /Contents). It extracts the leaf X.509 signer name (CN, givenName/surname), organization, German ISIS-MTT professional admission roles, Issuer CA, eIDAS QCStatements (QES/QSCD), /Prop_Build signing software, and RFC 3161 TSA timestamps, then verifies SHA-256/384/512 over exact /ByteRange slices to detect Post-Signature Shadow Attacks (CVE-2021-44707)."
+              "text": "PDFWitness parses ASN.1 DER and BER CMS SignedData structures locally (supporting both <hex> and literal (...) /Contents). It extracts the leaf X.509 signer name (CN, givenName/surname), organization, German ISIS-MTT professional admission roles, Issuer CA, eIDAS QCStatements (QES/QSCD), /Prop_Build signing software, and RFC 3161 TSA timestamps, then verifies SHA-256/384/512 over exact /ByteRange slices to detect Post-Signature Shadow Attacks (CVE-2020-9592)."
             }
           },
           {
@@ -244,7 +244,7 @@
     ]
   }
   </script>
-  <link rel="stylesheet" href="./css/pdfwitness.css?v=2.0.3">
+  <link rel="stylesheet" href="./css/pdfwitness.css?v=2.0.5">
 </head>
 <body id="top">
   <!-- 1. TgWitness Glass Topbar -->
@@ -899,7 +899,7 @@
         </div>
         <div class="cve-ref-card">
           <div class="finding-top"><strong data-i18n="cveCard5Title">PKCS#7 / eIDAS Shadow Attack</strong><span class="badge crimson" data-i18n="cveCard5Badge">CRYPTO · 9.1</span></div>
-          <div class="mono cve-ref-sub" data-i18n="cveCard5Sub">CVE-2021-44707 · CVE-2020-9592 · Offline SHA-256</div>
+          <div class="mono cve-ref-sub" data-i18n="cveCard5Sub">CVE-2020-9592 · CVE-2020-9596 · Offline SHA-256</div>
           <div data-i18n="cveCard5Desc">Verifies CMS SignerInfo messageDigest against exact /ByteRange slices, extracts X.509 CN / CA / eIDAS QES / /Prop_Build, and catches unsigned post-signature page modifications.</div>
         </div>
         <div class="cve-ref-card">
@@ -1107,7 +1107,7 @@
           <span class="case-sources-label" data-i18n="caseSourcesLabel">Primary Verification Sources:</span>
           <a href="https://helpx.adobe.com/security/products/xmp/apsb21-65.html" target="_blank" rel="noopener noreferrer">Adobe APSB21-65 (2021-08-17)</a>
           <a href="https://nvd.nist.gov/vuln/detail/CVE-2021-36050" target="_blank" rel="noopener noreferrer">NVD CVE-2021-36050 (CVSS 7.8)</a>
-          <a href="https://nvd.nist.gov/vuln/detail/CVE-2021-44707" target="_blank" rel="noopener noreferrer">NVD CVE-2021-44707 (Shadow Attack)</a>
+          <a href="https://nvd.nist.gov/vuln/detail/CVE-2020-9592" target="_blank" rel="noopener noreferrer">NVD CVE-2020-9592 (Shadow Attack)</a>
           <a href="https://www.litera.com/news-and-insights/press-releases/litera-acquires-docscorp" target="_blank" rel="noopener noreferrer">Litera / DocsCorp EOL (2021-03-31)</a>
           <a href="https://releases.aspose.com/pdf/net/release-notes/2020/aspose-pdf-for-net-20-8-release-notes/" target="_blank" rel="noopener noreferrer">Aspose.PDF 20.8 (2020-08-12)</a>
           <a href="https://d-nb.info/1205328246" target="_blank" rel="noopener noreferrer">DNB 1205328246 (Scrum PhD)</a>
@@ -1135,7 +1135,7 @@
         </details>
         <details class="faq-item">
           <summary data-i18n="faqQ3">How does PDFWitness verify PKCS#7, PAdES, and eIDAS digital signatures completely offline?</summary>
-          <p data-i18n="faqA3">PDFWitness parses ASN.1 DER and BER CMS SignedData structures locally (supporting both &lt;hex&gt; and literal (...) /Contents). It extracts the leaf X.509 signer name (CN, givenName/surname), organization, German ISIS-MTT roles, Issuer CA, eIDAS QCStatements, /Prop_Build signing software, and RFC 3161 TSA timestamps, then verifies SHA-256/384/512 over exact /ByteRange slices to detect Post-Signature Shadow Attacks (CVE-2021-44707).</p>
+          <p data-i18n="faqA3">PDFWitness parses ASN.1 DER and BER CMS SignedData structures locally (supporting both &lt;hex&gt; and literal (...) /Contents). It extracts the leaf X.509 signer name (CN, givenName/surname), organization, German ISIS-MTT roles, Issuer CA, eIDAS QCStatements, /Prop_Build signing software, and RFC 3161 TSA timestamps, then verifies SHA-256/384/512 over exact /ByteRange slices to detect Post-Signature Shadow Attacks (CVE-2020-9592).</p>
         </details>
         <details class="faq-item">
           <summary data-i18n="faqQ4">Why did some PDFs show "No signatures" even though a signer's name appears on the page?</summary>
@@ -1198,13 +1198,13 @@
 
   <script src="./lib/pdf.min.js"></script>
   <script src="./lib/pdf-lib.min.js"></script>
-  <script src="./js/pdfwitness-i18n.js?v=2.0.4"></script>
-  <script src="./js/pdfwitness-i18n-extra.js?v=2.0.4"></script>
-  <script src="./js/pdfwitness-crypto-asn1.js?v=2.0.4"></script>
-  <script src="./js/pdfwitness-rules.js?v=2.0.4"></script>
-  <script src="./js/pdfwitness-engine.js?v=2.0.4"></script>
-  <script src="./js/pdfwitness-remediate.js?v=2.0.4"></script>
-  <script src="./js/pdfwitness-specimens.js?v=2.0.4"></script>
-  <script src="./js/pdfwitness-ui.js?v=2.0.4"></script>
+  <script src="./js/pdfwitness-i18n.js?v=2.0.5"></script>
+  <script src="./js/pdfwitness-i18n-extra.js?v=2.0.5"></script>
+  <script src="./js/pdfwitness-crypto-asn1.js?v=2.0.5"></script>
+  <script src="./js/pdfwitness-rules.js?v=2.0.5"></script>
+  <script src="./js/pdfwitness-engine.js?v=2.0.5"></script>
+  <script src="./js/pdfwitness-remediate.js?v=2.0.5"></script>
+  <script src="./js/pdfwitness-specimens.js?v=2.0.5"></script>
+  <script src="./js/pdfwitness-ui.js?v=2.0.5"></script>
 </body>
 </html>
